@@ -1,0 +1,15 @@
+{
+  "participants": 258,
+  "recordings": 3612,
+  "features_per_recording": 74,
+  "allclose": true,
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "bitwise_equal": true,
+  "max_absolute_difference": 0.0,
+  "extraction_seconds": 124.21108399986406,
+  "zero_radius_recordings": 0,
+  "other_channels_unchanged": true,
+  "extractor_modified": false,
+  "raw_source": "Unresampled raw signal arrays inside merged JSON, as original prepare.py; not SVC substitution"
+}

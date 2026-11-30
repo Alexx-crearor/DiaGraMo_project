@@ -1,0 +1,9 @@
+{
+  "completed_folds_replayed": 18,
+  "refits": 0,
+  "all_checkpoint_hashes_unchanged": true,
+  "normalized_caches_hash_checked": 258,
+  "pooled_and_fold_metrics_unchanged": true,
+  "prediction_replay_tolerance": 1e-12,
+  "wall_seconds": 2.8004727000079583
+}

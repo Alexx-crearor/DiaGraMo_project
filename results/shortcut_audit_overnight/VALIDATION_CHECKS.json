@@ -1,0 +1,22 @@
+{
+  "tests_returncode": 0,
+  "protected_files_checked": 4370,
+  "protected_files_changed": 0,
+  "raw_sources_checked": 258,
+  "raw_sources_changed": 0,
+  "no_individual_ids_in_public_outputs": true,
+  "private_output_tracked": false,
+  "full_oof_models": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "all_preprocessing_train_only": true,
+  "cohort_and_folds_identical": true,
+  "baseline_metrics_replayed": true,
+  "prespecified_whitelist_groups_normalization": true,
+  "outer_test_model_selection": false,
+  "config_hash_unchanged": true,
+  "valid": true
+}

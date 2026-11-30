@@ -1,0 +1,109 @@
+{
+  "seed": 42,
+  "cohort": 258,
+  "target": "group",
+  "folds": 6,
+  "fold_source": "results/cv/fold_assignments.csv",
+  "models": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "M0": "Reuse saved protected Kinematic LightGBM OOF; no refit",
+  "M1_whitelist": [
+    "median_dt_positive",
+    "duplicate_dt_fraction",
+    "invalid_dt_fraction",
+    "large_gap_fraction",
+    "x_min_observed_step",
+    "y_min_observed_step",
+    "time_min_observed_step",
+    "pressure_min_observed_step"
+  ],
+  "M1_input": "Existing original-SVC quality audit; arithmetic mean per recording within participant",
+  "M2_groups": [
+    "velocity",
+    "acceleration",
+    "jerk",
+    "peaks",
+    "lifts",
+    "curvature"
+  ],
+  "M2_features": 350,
+  "M3_features": 1036,
+  "M3_input": "Original unresampled per-record signal arrays in clean_data merged JSON, exactly as scripts/prepare.py baseline; do not substitute original SVC exporter path",
+  "M3_normalization": "For every original recording: subtract first x/y, divide both by max(sqrt(mean((x-x0)^2+(y-y0)^2)),1e-12); before extractor timestamp filtering; all other channels unchanged",
+  "M3_identity_required": "All258 participants and3612recordings; same extractor,task order,74feature names; rtol1e-6 atol1e-6; report exact equality separately",
+  "estimator": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.05,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 200,
+    "n_jobs": 4,
+    "num_leaves": 15,
+    "objective": null,
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "verbosity": -1
+  },
+  "pipeline": [
+    "SimpleImputer median",
+    "VarianceThreshold threshold0",
+    "StandardScaler",
+    "Original LightGBM"
+  ],
+  "preprocessing_fit_scope": "Outer Train only; same immutable baseline factory for M1/M2/M3",
+  "threshold": "Original estimator.predict; assert equals probability>0.5; no threshold tuning",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 42,
+    "sampling": "Unstratified IID participant resampling; identical indices for all model contrasts; fitted models fixed",
+    "primary": "Delta pooled Macro-F1 versus M0"
+  },
+  "no_feature_search": true,
+  "no_test_model_selection": true,
+  "cpu_threads": 4,
+  "gpu_used": false,
+  "source_checksums": {
+    "data/derived/kinematic.npz": "ca91e1a9db290d8af403f9a486e5e7b3f2a298144b0335b8c67179ef8bff1616",
+    "data/derived/schema.json": "e08086adca87e4f2e48ad73606a472cabdcbe69574297a40f9bc06e549aaf94d",
+    "results/kinematic_xai/feature_mapping.csv": "036704374fb3a1bd5ed4a4229ef64e1ff3d78a91d8bf18fe3bac47bdb9d5901d",
+    "results/cv/fold_assignments.csv": "e1bcee25899c0bd4ce7d3a7c46c5ac0c9a81556840cff20093073d9211fdb2de",
+    "results/cv/kinematic__LightGBM.oof.csv": "3baf053f49e1823aed04b7d3b92570827820ea72f3b75beffa3b52f9e23714b0",
+    "results/cv/kinematic__LightGBM.json": "f4153133d7604106c785e8d81530219b06f64b4ab8740bc847cb1c94dffd3ea1",
+    "results/cv/settings.json": "214d3e30c2140b6b9f1f162b5ae9a4bb3784c262fcddc744da5810268023769a",
+    "results/data_audit_v3/sensor_quality_by_participant.csv": "b99124212c2889c0b198194b272d0d5ecb6fb4dc7f7e2287ee54b43e33f8bbd0",
+    "scripts/evaluate.py": "a5960b982b06b229aee20b7b8487ac6d617c590b2708fc453d579c8086f6aa1a",
+    "scripts/prepare.py": "52212edd80634d5a307ff2daa08194a6c4b3546ac254d98fec604189e1aa7c87",
+    "src/diagramo/features.py": "95ea85122f983e971ae6f2dbd5a14cc8aa2ede157e5db909b932ffed9b02b9b9",
+    "src/diagramo/branches/kinematic.py": "436fb5804bef263bdb3dd9d8f86ded9f428e8e814e650ee4a052d3079ea49eef",
+    "scripts/data_audit_v3/phase_d.py": "b3e7ba3a51ed9c56de705c23db3408e2e9c3b4bd02aa082956e6c68a404d4ad3"
+  },
+  "code_checksums": {
+    "scripts/shortcut_audit/core.py": "9ba08d1a0e888dfa159ad3167f4a70e4bc7e19ea49ac8da0da6a2b9d089ae684",
+    "scripts/shortcut_audit/report.py": "22071d97da5702b1a8f45afc9718b4671ffaad54fbe39ca62cacd84ff2fe905c",
+    "scripts/shortcut_audit/run.py": "60707984c96289c3564bee900d82f713dae8f5c70a17bba375892a314fd5be18",
+    "scripts/shortcut_audit/text_vi.py": "02111b6c40d32a339e1bb0055f679fa23b3e95042c8b0480250dbb18f896dd74",
+    "scripts/shortcut_audit/__init__.py": "95c7843333036e1cda6ee78f3eff378b5c1adc68bc3e00cef41830ceabf50978",
+    "scripts/shortcut_audit/figures/gen_fig_shortcut.py": "a8f9ebe786608c8cdb2a122804227ec9ee2f488773d3a4250a02a999d875e346",
+    "scripts/shortcut_audit/figures/__init__.py": "e99e0ee3506b1cd070bf197cccdbafb12179f863d6af2dcf6b24212fd005622b"
+  },
+  "dependencies": {
+    "numpy": "1.25.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.7.0",
+    "scipy": "1.15.3"
+  }
+}

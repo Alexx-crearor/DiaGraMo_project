@@ -1,0 +1,4 @@
+model,reference,delta_f1_macro,ci95_low,ci95_high,status,paired_participants,bootstrap_replicates,seed,corrected,harmed,bootstrap_scope
+M1,M0,-0.11722062543667389,-0.1797087535363966,-0.051995092082224435,COMPLETE,258,2000,42,21,50,Same IID participant resample indices for all contrasts; fixed fitted OOF; unstratified; no source/fit uncertainty
+M2,M0,-0.14061640288368182,-0.1969339307225424,-0.08888327620364266,COMPLETE,258,2000,42,10,46,Same IID participant resample indices for all contrasts; fixed fitted OOF; unstratified; no source/fit uncertainty
+M3,M0,-0.03236382114298564,-0.08036275816401274,0.015014529599349444,COMPLETE,258,2000,42,15,23,Same IID participant resample indices for all contrasts; fixed fitted OOF; unstratified; no source/fit uncertainty

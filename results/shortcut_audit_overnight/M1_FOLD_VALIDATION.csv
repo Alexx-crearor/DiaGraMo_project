@@ -1,0 +1,7 @@
+model,fold,train_participants,test_participants,features_before,features_after,wall_seconds,checkpoint_sha256,preprocessing_fit,train_test_overlap,action
+M1,0,215,43,8,8,0.11594909999985248,80bbad0c96b9f15a4dea957b34d9abe2540e966d133037ad1bfb8c49eb91c83f,Train indices only;215participants,0,REPLAY_NO_REFIT
+M1,1,215,43,8,8,0.04834449998452328,d5ed80670f09e2c3554fc0bfec94d6232974e6c6492d7092e30a5f98bbeebfce,Train indices only;215participants,0,REPLAY_NO_REFIT
+M1,2,215,43,8,8,0.04999540001153946,1135d69b4b1429d82e33a2a0f82b024a803ef2bbe555310f76a8ba86eb16304e,Train indices only;215participants,0,REPLAY_NO_REFIT
+M1,3,215,43,8,8,0.047369000007165596,5ab952042c6f5d03b3e8c22df882431ceb03cf732809a76a9dce95879badc07f,Train indices only;215participants,0,REPLAY_NO_REFIT
+M1,4,215,43,8,8,0.04427610000129789,d370992b9c07c35cd8d0348a9bd1c2d6be795dcf20659ae41864528b8ecccba1,Train indices only;215participants,0,REPLAY_NO_REFIT
+M1,5,215,43,8,8,0.04688340000575408,ac34c5470cad3a2edb749f3629d66fc50904de7267dbbd9f2530a9497eda4001,Train indices only;215participants,0,REPLAY_NO_REFIT

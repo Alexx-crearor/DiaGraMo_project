@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "path": "results/shortcut_audit_overnight/FEATURE_GROUPS.csv",
+      "sha256": "a5f24d53f11b78a7dc11ae526bcb06f0f18fdd6e7f67fc4fe20711e3c94141cc",
+      "bytes": 306575
+    },
+    {
+      "path": "results/shortcut_audit_overnight/figures/model_comparison.pdf",
+      "sha256": "d9e7be1c73f47d21802ad08c982c596de261062fa9370ecf241ae26081595566",
+      "bytes": 13859
+    },
+    {
+      "path": "results/shortcut_audit_overnight/figures/model_comparison.png",
+      "sha256": "63a5c22d818a801fdecf89a23d0e29d83db3cd256f2ea5b609b8383f16c5e4cd",
+      "bytes": 133584
+    },
+    {
+      "path": "results/shortcut_audit_overnight/figures/model_comparison.svg",
+      "sha256": "c1e850a832dbcea4cbf39af83464a0231d70159930fd83498f11da881c099af8",
+      "bytes": 10063
+    },
+    {
+      "path": "results/shortcut_audit_overnight/figures/paired_ci.pdf",
+      "sha256": "b3a43387d4fe4f7e0529e0e8d1d7d4806a9816762ed9e7ed79755a141fe16a6d",
+      "bytes": 15446
+    },
+    {
+      "path": "results/shortcut_audit_overnight/figures/paired_ci.png",
+      "sha256": "a5ea50fb975645338cd2bf033e8a070075af4adbd4f6e06b12a3fc189dfb63f8",
+      "bytes": 127373
+    },
+    {
+      "path": "results/shortcut_audit_overnight/figures/paired_ci.svg",
+      "sha256": "d978102d05f7184ee189fbe901cc73a28366046262345f8d74246342c6c42a58",
+      "bytes": 10975
+    },
+    {
+      "path": "results/shortcut_audit_overnight/FOLD_METRICS.csv",
+      "sha256": "fae6ac97db9027f66e79d18bd86e37c5dffa7f4ea8316878ab72f7da330357f6",
+      "bytes": 2100
+    },
+    {
+      "path": "results/shortcut_audit_overnight/IDENTITY_EXTRACTION_VALIDATION.json",
+      "sha256": "89a23a3d26d56459c9edaea9b0896f5ed13b2dccc539667f14fc0d146ac76c53",
+      "bytes": 370
+    },
+    {
+      "path": "results/shortcut_audit_overnight/LOCK_VALIDATION.json",
+      "sha256": "69e85ddb4f5875932e796e10c133b6d3032ed8c837d99638dca10b8e74ffa2aa",
+      "bytes": 172
+    },
+    {
+      "path": "results/shortcut_audit_overnight/LOCKED_CONFIG.json",
+      "sha256": "3fae392eb9d8d00e38fac689a28dde6bc77d9ee08ac8412287c6bff92375bc25",
+      "bytes": 4962
+    },
+    {
+      "path": "results/shortcut_audit_overnight/M1_FOLD_VALIDATION.csv",
+      "sha256": "5255927ff8f72aeabce20350e50d19632d87348f9210632046b76d1dbc100650",
+      "bytes": 1086
+    },
+    {
+      "path": "results/shortcut_audit_overnight/M2_FOLD_VALIDATION.csv",
+      "sha256": "3f0f941376498836949ceb1c0f50ec093dea59a43cf8ff837c68626bc7f3f479",
+      "bytes": 1106
+    },
+    {
+      "path": "results/shortcut_audit_overnight/M3_EXTRACTION_PROGRESS.json",
+      "sha256": "4a91d3a65f74679d929a9c86491bf0ac85e2fa9848e06d55aead7e646b914e18",
+      "bytes": 126
+    },
+    {
+      "path": "results/shortcut_audit_overnight/M3_FOLD_VALIDATION.csv",
+      "sha256": "8efc5e0b21fceada09472799ef4e2b4bbe07df00140d5e34adaab920f0384e9c",
+      "bytes": 1117
+    },
+    {
+      "path": "results/shortcut_audit_overnight/M3_IDENTITY_PROGRESS.json",
+      "sha256": "b1a82243712c956a4a49669683e137512bbb6e41c7d5fdce8a0ec97fd56710de",
+      "bytes": 80
+    },
+    {
+      "path": "results/shortcut_audit_overnight/MODEL_METRICS.csv",
+      "sha256": "90006608c4954fd011f53b0e26bee1d78295a5b52f8b467124d957fe5ec91cb4",
+      "bytes": 1262
+    },
+    {
+      "path": "results/shortcut_audit_overnight/PAIRED_COMPARISON.csv",
+      "sha256": "30bee153a1781a9e02782ba8dc7a2e5d757a9e8a964a8fad3d3d79b8cc584165",
+      "bytes": 772
+    },
+    {
+      "path": "results/shortcut_audit_overnight/PRESERVATION_BEFORE.json",
+      "sha256": "3da4091ca08691cb0eadddf7138814875bcbdd31d9cf4b9ae59b8a3a6ea44a1d",
+      "bytes": 227
+    },
+    {
+      "path": "results/shortcut_audit_overnight/REPORT_VI.md",
+      "sha256": "096e59be884b7f5cb3bd4d46a32eb7fb336e5e89a05f801cab5132c3c14d2955",
+      "bytes": 5690
+    },
+    {
+      "path": "results/shortcut_audit_overnight/RESUME_VALIDATION.json",
+      "sha256": "86d0dd760d7dc37569881a141f7dfbdc3e9e8df44a88da8794fd3f7697740da7",
+      "bytes": 266
+    },
+    {
+      "path": "results/shortcut_audit_overnight/RUN_STATUS.json",
+      "sha256": "15eb97a8baf5581001a5b697fe6453210264ae82fb6d7ea0e602a593e24fda60",
+      "bytes": 7452
+    },
+    {
+      "path": "results/shortcut_audit_overnight/SPATIAL_EXTRACTION_VALIDATION.json",
+      "sha256": "ea727cc2bb6f8137f2ddecbbcabc58a4747261cf23aad6dbd692c5a81806dda2",
+      "bytes": 462
+    },
+    {
+      "path": "results/shortcut_audit_overnight/TEST_RESULTS.json",
+      "sha256": "1b478dd811b50aee42e2e597ad87103a653f16e7867a9f76c02ea75f87e0fb68",
+      "bytes": 59
+    },
+    {
+      "path": "results/shortcut_audit_overnight/VALIDATION_CHECKS.json",
+      "sha256": "1e7665efedf3095569323d28046d4cd74c802c6d97a2a4eb45b027b620469f41",
+      "bytes": 581
+    },
+    {
+      "path": "scripts/shortcut_audit/__init__.py",
+      "sha256": "95c7843333036e1cda6ee78f3eff378b5c1adc68bc3e00cef41830ceabf50978",
+      "bytes": 75
+    },
+    {
+      "path": "scripts/shortcut_audit/core.py",
+      "sha256": "9ba08d1a0e888dfa159ad3167f4a70e4bc7e19ea49ac8da0da6a2b9d089ae684",
+      "bytes": 6763
+    },
+    {
+      "path": "scripts/shortcut_audit/figures/__init__.py",
+      "sha256": "e99e0ee3506b1cd070bf197cccdbafb12179f863d6af2dcf6b24212fd005622b",
+      "bytes": 51
+    },
+    {
+      "path": "scripts/shortcut_audit/figures/gen_fig_shortcut.py",
+      "sha256": "a8f9ebe786608c8cdb2a122804227ec9ee2f488773d3a4250a02a999d875e346",
+      "bytes": 2957
+    },
+    {
+      "path": "scripts/shortcut_audit/report.py",
+      "sha256": "22071d97da5702b1a8f45afc9718b4671ffaad54fbe39ca62cacd84ff2fe905c",
+      "bytes": 9020
+    },
+    {
+      "path": "scripts/shortcut_audit/run.py",
+      "sha256": "60707984c96289c3564bee900d82f713dae8f5c70a17bba375892a314fd5be18",
+      "bytes": 18633
+    },
+    {
+      "path": "scripts/shortcut_audit/text_vi.py",
+      "sha256": "02111b6c40d32a339e1bb0055f679fa23b3e95042c8b0480250dbb18f896dd74",
+      "bytes": 6516
+    },
+    {
+      "path": "tests/shortcut_audit/test_audit.py",
+      "sha256": "2496c95eeaca7ce9b83f9a5ff66dafaef84dfd10b31def5f47d711f24e86da18",
+      "bytes": 4492
+    }
+  ]
+}

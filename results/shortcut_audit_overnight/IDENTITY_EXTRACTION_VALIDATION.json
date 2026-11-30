@@ -1,0 +1,12 @@
+{
+  "participants": 258,
+  "recordings": 3612,
+  "allclose": true,
+  "rtol": 1e-06,
+  "atol": 1e-06,
+  "bitwise_equal": true,
+  "max_absolute_difference": 0.0,
+  "identity_extraction_seconds": 115.00062770015211,
+  "spatial_transform_started_after_full_identity": true,
+  "input": "Original unresampled merged-JSON recording arrays, identical to prepare.py"
+}

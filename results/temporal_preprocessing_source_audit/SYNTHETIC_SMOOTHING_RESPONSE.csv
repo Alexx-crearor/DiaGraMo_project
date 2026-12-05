@@ -1,0 +1,6 @@
+signal,frequency_per_source_second,amplitude_ratio,expected_amplitude_ratio
+synthetic_uniform_sine,5,0.9938441702975689,0.9938441702975689
+synthetic_uniform_sine,10,0.9755282581475768,0.9755282581475768
+synthetic_uniform_sine,20,0.9045084971874738,0.9045084971874736
+synthetic_uniform_sine,40,0.6545084971874741,0.6545084971874737
+synthetic_uniform_sine,80,0.09549150281252618,0.0954915028125263

@@ -1,0 +1,9 @@
+experiment,intervention,signal_contract,reference,fixed_epochs,participants,folds
+T0,historical checkpoint and OOF,"Original 21 channels, pen changes and original clock-quality cuts",historical_T0,28,258,6
+T1,timestamp quality,Raw events and endpoints; 0.0001–0.040 valid intervals; midpoint acceleration,historical_T0,28,258,6
+T2,resampling,"T1 plus independent 0.005 contact grid, true endpoints, unchanged pen-up, no interpolation across cuts",T1,28,258,6
+T3,smoothing,T1 plus one three-point time-aware filter on contact x/y/pressure; T1 is no-smoothing control,T1,28,258,6
+T4_clock,clock family,"Ordinal differences, pen-only cuts, no elapsed/interval/clock flags, ordinal relation clock",historical_T0,28,258,6
+T4_motion,derived motion channels,Neutralize channels 8:15 including velocity/acceleration validity; preserve clock and original structure,historical_T0,28,258,6
+T4_scale,pressure and XY scale,Neutral pressure; task-local XY RMS radius before channel derivatives and segment centroids,historical_T0,28,258,6
+T4_metadata,relative temporal metadata,"Neutralize segment start/end/duration input; preserve sample clock, spatial relation and membership",historical_T0,28,258,6

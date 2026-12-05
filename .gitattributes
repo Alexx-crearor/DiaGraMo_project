@@ -18,3 +18,5 @@
 /tests/test_raw_temporal_v2*.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
 /results/raw_temporal_v2/**/*.svg -whitespace
 /results/raw_temporal_v2/**/*.log -whitespace
+/scripts/temporal_preprocessing_source_audit/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+/results/temporal_preprocessing_source_audit/**/*.svg -whitespace

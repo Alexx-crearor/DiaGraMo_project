@@ -16,3 +16,5 @@ results/raw_temporal_v2/cache/
 results/raw_temporal_v2/checkpoints/
 results/raw_temporal_v2/runtime_processes.json
 results/raw_temporal_v2/**/*.tmp
+results/temporal_preprocessing_source_audit/figures/representative_strokes.png
+results/temporal_preprocessing_source_audit/figures/representative_strokes.svg

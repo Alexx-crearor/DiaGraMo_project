@@ -1,0 +1,402 @@
+{
+  "S1": "completed",
+  "S3": "completed",
+  "participants": 258,
+  "S2": {
+    "T0": {
+      "embeddings": 6,
+      "probe": "completed"
+    },
+    "T1": {
+      "embeddings": 2,
+      "probe": "pending"
+    },
+    "T2": {
+      "embeddings": 0,
+      "probe": "pending"
+    },
+    "T3": {
+      "embeddings": 0,
+      "probe": "pending"
+    },
+    "T4_clock": {
+      "embeddings": 0,
+      "probe": "pending"
+    },
+    "T4_motion": {
+      "embeddings": 0,
+      "probe": "pending"
+    },
+    "T4_scale": {
+      "embeddings": 0,
+      "probe": "pending"
+    },
+    "T4_metadata": {
+      "embeddings": 0,
+      "probe": "pending"
+    }
+  },
+  "experiments": {
+    "T0": {
+      "cache_participants": null,
+      "float32_moment_participants": null,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "reused",
+          "epochs_completed": 28,
+          "max_logit_replay_error": 4.440892098500626e-16
+        },
+        {
+          "fold": 1,
+          "status": "reused",
+          "epochs_completed": 28,
+          "max_logit_replay_error": 8.881784197001252e-16
+        },
+        {
+          "fold": 2,
+          "status": "reused",
+          "epochs_completed": 28,
+          "max_logit_replay_error": 4.440892098500626e-16
+        },
+        {
+          "fold": 3,
+          "status": "reused",
+          "epochs_completed": 28,
+          "max_logit_replay_error": 4.440892098500626e-16
+        },
+        {
+          "fold": 4,
+          "status": "reused",
+          "epochs_completed": 28,
+          "max_logit_replay_error": 8.881784197001252e-16
+        },
+        {
+          "fold": 5,
+          "status": "reused",
+          "epochs_completed": 28,
+          "max_logit_replay_error": 8.881784197001252e-16
+        }
+      ],
+      "frozen_completed": 0
+    },
+    "T1": {
+      "cache_participants": 258,
+      "float32_moment_participants": 258,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
+        },
+        {
+          "fold": 1,
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
+        },
+        {
+          "fold": 2,
+          "status": "training",
+          "epochs_completed": 19,
+          "fixed_epochs": 28,
+          "next_cursor": 192,
+          "optimizer_steps": 537,
+          "worker_seconds": 1019.2189999999973
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    },
+    "T2": {
+      "cache_participants": 258,
+      "float32_moment_participants": 258,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 1,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 2,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    },
+    "T3": {
+      "cache_participants": 258,
+      "float32_moment_participants": 258,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 1,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 2,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    },
+    "T4_clock": {
+      "cache_participants": 258,
+      "float32_moment_participants": 258,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 1,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 2,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    },
+    "T4_motion": {
+      "cache_participants": null,
+      "float32_moment_participants": null,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 1,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 2,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    },
+    "T4_scale": {
+      "cache_participants": 258,
+      "float32_moment_participants": 258,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 1,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 2,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    },
+    "T4_metadata": {
+      "cache_participants": null,
+      "float32_moment_participants": null,
+      "fixed_recipe": [
+        {
+          "fold": 0,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 1,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 2,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 3,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 4,
+          "status": "pending",
+          "epochs_completed": 0
+        },
+        {
+          "fold": 5,
+          "status": "pending",
+          "epochs_completed": 0
+        }
+      ],
+      "frozen_completed": 6
+    }
+  },
+  "pipeline": {
+    "status": "returned",
+    "mode": "fit"
+  },
+  "superseded_attempt": {
+    "experiment": "T1",
+    "fold": 0,
+    "counts_as_completed": false,
+    "reason": "Recompute Train moments from float32 before float16 packing to match T0",
+    "progress": {
+      "status": "training",
+      "epochs_completed": 1,
+      "fixed_epochs": 28,
+      "next_cursor": 8,
+      "optimizer_steps": 28,
+      "worker_seconds": 51.84400000004098
+    }
+  },
+  "fold_counts": {
+    "planned_fixed_recipe": 42,
+    "completed_fixed_recipe": 2,
+    "planned_frozen_input_stress": 42,
+    "completed_frozen_input_stress": 42
+  },
+  "cohort": 258,
+  "folds": 6,
+  "seed": 42,
+  "bootstrap_replicates": 5000,
+  "git_base": "120a699",
+  "inference": "exploratory",
+  "worker_summary": "See per-fold checkpoint state",
+  "phase2": {
+    "T1": 2,
+    "T2": 0,
+    "complete_fits": 2,
+    "planned_fits": 12,
+    "state": "PARTIAL",
+    "probe": {
+      "quality": "complete",
+      "T0": "complete",
+      "T1": "pending_six_completed_encoders",
+      "T2": "pending_six_completed_encoders"
+    },
+    "stroke_participants": 258,
+    "gpu_pid": 17056,
+    "queue": {
+      "status": "waiting_for_existing_gpu_worker",
+      "pid": 18776,
+      "gpu_pid": 17056,
+      "updated_at_bangkok": "2026-12-05T23:31:25+07:00"
+    },
+    "updated_at_bangkok": "2026-12-05T23:48:31+07:00"
+  }
+}

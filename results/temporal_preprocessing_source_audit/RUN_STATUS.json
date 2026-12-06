@@ -8,11 +8,11 @@
       "probe": "completed"
     },
     "T1": {
-      "embeddings": 2,
+      "embeddings": 6,
       "probe": "pending"
     },
     "T2": {
-      "embeddings": 0,
+      "embeddings": 6,
       "probe": "pending"
     },
     "T3": {
@@ -98,27 +98,27 @@
         },
         {
           "fold": 2,
-          "status": "training",
-          "epochs_completed": 19,
-          "fixed_epochs": 28,
-          "next_cursor": 192,
-          "optimizer_steps": 537,
-          "worker_seconds": 1019.2189999999973
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 3,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 4,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 5,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         }
       ],
       "frozen_completed": 6
@@ -129,33 +129,39 @@
       "fixed_recipe": [
         {
           "fold": 0,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 1,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 2,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 3,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 4,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         },
         {
           "fold": 5,
-          "status": "pending",
-          "epochs_completed": 0
+          "status": "completed",
+          "epochs_completed": 28,
+          "optimizer_steps": 756
         }
       ],
       "frozen_completed": 6
@@ -366,7 +372,7 @@
   },
   "fold_counts": {
     "planned_fixed_recipe": 42,
-    "completed_fixed_recipe": 2,
+    "completed_fixed_recipe": 12,
     "planned_frozen_input_stress": 42,
     "completed_frozen_input_stress": 42
   },
@@ -378,25 +384,23 @@
   "inference": "exploratory",
   "worker_summary": "See per-fold checkpoint state",
   "phase2": {
-    "T1": 2,
-    "T2": 0,
-    "complete_fits": 2,
+    "T1": 6,
+    "T2": 6,
+    "complete_fits": 12,
     "planned_fits": 12,
-    "state": "PARTIAL",
+    "state": "COMPLETE",
     "probe": {
       "quality": "complete",
       "T0": "complete",
-      "T1": "pending_six_completed_encoders",
-      "T2": "pending_six_completed_encoders"
+      "T1": "complete",
+      "T2": "complete"
     },
     "stroke_participants": 258,
-    "gpu_pid": 17056,
+    "gpu_pid": null,
     "queue": {
-      "status": "waiting_for_existing_gpu_worker",
-      "pid": 18776,
-      "gpu_pid": 17056,
-      "updated_at_bangkok": "2026-12-05T23:31:25+07:00"
+      "status": "completed",
+      "updated_at_bangkok": "2026-12-06T03:37:50+07:00"
     },
-    "updated_at_bangkok": "2026-12-05T23:48:31+07:00"
+    "updated_at_bangkok": "2026-12-06T13:34:17+07:00"
   }
 }

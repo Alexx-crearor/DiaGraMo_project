@@ -3,13 +3,73 @@ import json
 
 import pandas as pd
 
-from common import OUT
+from common import AUDIT, OUT, csv
 from temporal_preprocessing_source_audit.report import percent, table
 
 
 def read(name, **kwargs):
     path = OUT/f'{name}.csv'
     return pd.read_csv(path, **kwargs) if path.is_file() else pd.DataFrame()
+
+
+def embedding_deltas(probe):
+    keys = ['target', 'group']
+    support = ['n', 'classes', 'unseen_test']
+    metrics = ['accuracy', 'f1_macro', 'balanced_accuracy']
+    result_columns = ['representation', *keys, *support, *metrics,
+                      *(f't0_{name}' for name in metrics), *(f'delta_{name}' for name in metrics)]
+    if probe.empty:
+        return pd.DataFrame(columns=result_columns)
+    reported = probe.loc[probe.fold.eq('pooled') & probe.status.eq('complete') & probe.method.eq('logistic')]
+    candidates = reported.loc[reported.representation.isin(['T1', 'T2']), ['representation', *keys, *support, *metrics]]
+    base = reported.loc[reported.representation.eq('T0'), [*keys, *support, *metrics]]
+    matched = candidates.merge(base, on=keys, validate='many_to_one', suffixes=('', '_base'))
+    if len(matched) != len(candidates) or not all(matched[key].eq(matched[f'{key}_base']).all() for key in support):
+        raise ValueError('Phase 2 source probe comparisons require identical support and held-out source visibility')
+    for name in metrics:
+        matched[f't0_{name}'] = matched[f'{name}_base']
+        matched[f'delta_{name}'] = matched[name] - matched[f't0_{name}']
+    return matched[result_columns]
+
+
+def synthesize_source(probe, shifts):
+    association = pd.read_csv(AUDIT/'source_association_metrics.csv').set_index('field')
+    city, site = (association.loc[name] for name in ('id_city', 'id_school_ppp'))
+    confounding = (f'**Liên hệ nguồn–nhãn.** Cramér V là {city.cramers_v:.3f} theo city và {site.cramers_v:.3f} theo site. '
+                   f'Chỉ {int(city.mixed_sources)}/{int(city.categories)} city và '
+                   f'{int(site.mixed_sources)}/{int(site.categories)} site có cả hai nhãn. '
+                   'Điểm OOF trên cohort này chưa tách được đóng góp của tín hiệu gắn với group và bối cảnh thu thập. '
+                   '[Đối chiếu nhãn theo nguồn](../data_audit_v3/source_label_contingency.csv)')
+    detection = '**Khả năng đọc thông tin nguồn.** Đang chờ source probe.'
+    if not probe.empty:
+        matched = probe[probe.fold.eq('pooled') & probe.status.eq('complete') & probe.target.eq('id_school_ppp') & probe.group.eq('0')]
+        points = matched[matched.method.eq('logistic')].set_index('representation')
+        null = matched[matched.method.eq('permuted_feature_alignment')].set_index('representation')
+        descriptions = []
+        for name in ('quality', 'T0', 'T1', 'T2'):
+            if name in points.index:
+                label = 'đặc trưng chất lượng' if name == 'quality' else name
+                descriptions.append(f'{label} {percent(points.loc[name, "f1_macro"])}% '
+                                    f'(cận trên đối chứng {percent(null.loc[name, "f1_macro_null_high95"])}%)')
+        if descriptions:
+            detection = (f'**Khả năng đọc thông tin nguồn.** Trên {int(points.iloc[0].n)} người group 0 tại City 1, '
+                         'Macro-F1 dự đoán site là ' + ', '.join(descriptions) + '. '
+                         'Nhãn group và city giống nhau trong phạm vi này. So sánh đo khả năng của probe tuyến tính '
+                         'trên cohort hiện có. [Source probe](SOURCE_PROBE_VALIDATION.csv)')
+    acquisition_rows = []
+    if not shifts.empty:
+        interventions = shifts[shifts.scope.eq('all') & shifts.label.eq('all')].set_index('experiment')
+        for name, tag in [('T4_clock', 'clock'), ('T4_scale', 'áp lực/thang tọa độ')]:
+            row = interventions.loc[name]
+            acquisition_rows.append(f'{tag} đổi {int(row.label_switches)}/{int(row.n)} dự đoán '
+                                    f'và có Δ accuracy {percent(row.accuracy - row.t0_accuracy)} điểm %')
+    acquisition = ('**Độ nhạy acquisition.** Sai khác Δt trung vị giữa người biến mất khi làm tròn ở mức chẩn đoán 9 chữ số. '
+                   'Đây là bằng chứng về độ nhạy số học. [Kiểm tra precision](ACQUISITION_PRECISION.csv)')
+    if acquisition_rows:
+        acquisition += (' Trên T0 đóng băng, thay ' + ' còn thay '.join(acquisition_rows) + '. '
+                        'Hai can thiệp cũng làm đổi các đầu vào mang thông tin vận động. '
+                        '[Độ nhạy quyết định](GROUP_DECISION_SENSITIVITY.csv)')
+    return '\n\n'.join((confounding, detection, acquisition))
 
 
 def main():
@@ -21,6 +81,9 @@ def main():
     rese = read('RESAMPLING_VALIDATION')
     intervals = read('RESAMPLING_DT_DISTRIBUTION')
     group = read('GROUP_DECISION_SENSITIVITY', dtype={'label': str})
+    source_delta = embedding_deltas(probe)
+    csv(OUT/'SOURCE_PROBE_EMBEDDING_DELTAS.csv', source_delta)
+    evidence = synthesize_source(probe, group)
     phase = status['phase2']
     metrics = table(['Mô hình', 'Fold', 'n OOF', 'Accuracy', 'Macro-F1', 'ROC-AUC', 'Balanced accuracy'],
                     [(r.experiment, f'{r.folds}/6', r.n, *(percent(getattr(r,k)) for k in
@@ -42,7 +105,7 @@ def main():
             coverage.append((name, fold['fold'], fold['status'], fold.get('epochs_completed',0), fold.get('optimizer_steps','—')))
     progress = table(['Biến thể','Fold','Trạng thái','Epoch hoàn tất','Bước optimizer'], coverage)
     src_table = 'Đang tính đối chứng hoán vị và ma trận nhầm lẫn.'
-    src_text = ''
+    src_deltas = 'So sánh embedding đang chờ biến thể có đủ sáu encoder.'
     if len(probe):
         pooled = probe[probe.fold.eq('pooled') & probe.status.eq('complete')]
         cells = pooled[pooled.method.eq('logistic')]
@@ -57,12 +120,10 @@ def main():
                          f'{null.f1_macro_null_upper_tail:.2f}'))
         src_table = table(['Đích','Group','Đầu vào','n','Lớp','Test thiếu lớp Train','Acc.','Macro-F1','Bal. acc.',
                            'F1 đa số','95% F1 hoán vị','Tỷ lệ đuôi trên'], rows)
-        key = ('T0','id_school_ppp','0')
-        model = controls.loc[(*key,'logistic')]
-        null = controls.loc[(*key,'permuted_feature_alignment')]
-        src_text = (f'Trong group 0 tại City 1, embedding T0 có Macro-F1 {percent(model.f1_macro)}% và '
-                    f'balanced accuracy {percent(model.balanced_accuracy)}%. Cận trên 95% của Macro-F1 hoán vị là '
-                    f'{percent(null.f1_macro_null_high95)}%. Kết quả đo mức nhận diện site của một probe tuyến tính.')
+    if not source_delta.empty:
+        src_deltas = table(['Embedding so với T0','Đích','Group','n','Δ Accuracy','Δ Macro-F1','Δ Balanced accuracy'],
+            [(r.representation,r.target,r.group,int(r.n),percent(r.delta_accuracy),percent(r.delta_f1_macro),
+              percent(r.delta_balanced_accuracy)) for r in source_delta.itertuples()])
     phys = 'Phân tích theo stroke đang chờ đủ cohort.'
     retention = ''
     if len(motor) and len(rese):
@@ -79,10 +140,11 @@ def main():
                      f'{percent(index.loc[("T2","velocity_rms"),"median_ratio"])}% velocity RMS và '
                      f'{percent(index.loc[("T2","acceleration_rms"),"median_ratio"])}% acceleration RMS. '
                      f'T3 giữ {percent(index.loc[("T3","path_length"),"median_ratio"])}% độ dài quỹ đạo '
-                     f'nhưng còn {percent(index.loc[("T3","jerk_rms"),"median_ratio"])}% jerk RMS. '
+                     f'với {percent(index.loc[("T3","acceleration_rms"),"median_ratio"])}% acceleration RMS '
+                     f'và {percent(index.loc[("T3","jerk_rms"),"median_ratio"])}% jerk RMS. '
                      f'Đổi riêng công thức đạo hàm từ T0 sang T1 cho tỷ số RMS gia tốc T0/T1 là '
                      f'{percent(index.loc[("raw_T0_formula","acceleration_rms"),"median_ratio"])}%. '
-                     'Các mức suy giảm ở bậc cao là lý do để xếp T3 sau T1 và T2.')
+                     'Do mức suy giảm ở bậc cao, T3 được giữ ở phạm vi phân tích tín hiệu trong đợt này.')
         if len(intervals):
             bin5 = intervals.query('task == "all" and scope == "contact_dt" and bin == "4.5_to_5.5ms"').set_index('experiment')
             retention += (f' Tỷ lệ Δt tiếp xúc trong khoảng 4,5–5,5 ms tăng từ '
@@ -119,7 +181,7 @@ Phân tích thăm dò trên 258 người, với sáu outer fold cố định see
 
 {comparison}
 
-Các tỷ lệ trong bảng là %. Các dòng có dưới sáu fold chỉ dùng những người Test đã có dự đoán. CI percentile dùng 5.000 lần lấy mẫu ghép theo người trong từng fold × nhãn và điều kiện trên các model đã fit. Trọng số, kiến trúc, AdamW, batch và 28 epoch giữ theo cấu hình khóa. Chuẩn hóa học từ Train trên moment tính trước khi lưu cache float16. Mốc đầu phiên tái sử dụng T1 fold 0 và xác minh checkpoint fold 1 tại 12/28 epoch, bước 345. Test được dùng để tính metric sau epoch 28. [Audit giao thức](PHASE2_PROTOCOL_AUDIT.csv) · [Từng fold](RETRAINED_FOLD_METRICS.csv) · [So sánh ghép](RETRAINED_PAIRED_COMPARISON.csv) · [Biểu đồ F1](figures/retrained_temporal_macro_f1.svg) · [Biểu đồ CI](figures/retrained_temporal_paired_ci.svg)
+Các tỷ lệ trong bảng là %. Các dòng có dưới sáu fold chỉ dùng những người Test đã có dự đoán. CI percentile dùng 5.000 lần lấy mẫu ghép theo người trong từng fold × nhãn và điều kiện trên các model đã fit. Khởi tạo, kiến trúc, AdamW, batch và 28 epoch theo cấu hình khóa. Chuẩn hóa học từ Train trên moment tính trước khi lưu cache float16. Test được dùng để tính metric sau epoch 28. [Audit giao thức](PHASE2_PROTOCOL_AUDIT.csv) · [Từng fold](RETRAINED_FOLD_METRICS.csv) · [So sánh ghép](RETRAINED_PAIRED_COMPARISON.csv) · [Biểu đồ F1](figures/retrained_temporal_macro_f1.svg) · [Biểu đồ CI](figures/retrained_temporal_paired_ci.svg)
 
 {progress}
 
@@ -133,9 +195,11 @@ Stroke được ghép theo đầu–cuối và trạng thái pen-down của segm
 
 ## 3. Embedding có thông tin liên quan nguồn không?
 
-{src_text}
-
 {src_table}
+
+Các chênh lệch dưới đây là điểm phần trăm trên cùng người, cùng đích nguồn và cùng hỗ trợ lớp. [So sánh với T0](SOURCE_PROBE_EMBEDDING_DELTAS.csv)
+
+{src_deltas}
 
 Group 0 chỉ có City 1, nên city thiếu hỗ trợ để đánh giá. Trong mỗi group, probe giữ nguồn có ít nhất sáu người và thống kê nguồn hiếm/thiếu trong Train riêng. Cùng người và nhãn nguồn được dùng cho quality và từng embedding đủ sáu encoder. Mỗi encoder đọc cache đúng fold, checkpoint có hash và danh sách Train/Test khớp. Probe fit imputer, scaler và logistic trên Train. Đối chứng hoán vị xáo thứ tự hàng đặc trưng trong từng fold × group, giữ nguyên nhãn và biên Train/Test, rồi fit lại probe trong 99 lần. Các khoảng là phân bố đối chứng có điều kiện trên cohort và encoder đã fit. {' · '.join(links)}
 
@@ -147,9 +211,11 @@ Group 0 chỉ có City 1, nên city thiếu hỗ trợ để đánh giá. Trong 
 
 Đối chiếu T4 dùng dự đoán ngoài fold của T0 đóng băng trên đúng người. T4 scale bỏ pressure và chuẩn hóa bán kính tọa độ trước khi dựng đạo hàm và tâm segment. T4 clock thay clock vật lý, đạo hàm theo thời gian, cờ clock, biên do clock và metadata quan hệ. Những can thiệp này cũng đổi tín hiệu mang thông tin vận động. Kết quả định lượng độ nhạy của quyết định khi thay đầu vào. Cơ chế mô hình khai thác nguồn vẫn chưa xác định. Bảng theo từng nguồn và nhãn dùng ngưỡng mô tả tối thiểu sáu người. {group_links}
 
-## 5. Điều gì đã được xác minh và còn cần hỏi tác giả?
+## 5. Tổng hợp bằng chứng về nguồn thu thập
 
-Liên hệ source–label đã được xác nhận, với Cramér V khoảng 0,947 theo city và 0,957 theo site. Dấu hiệu trong tín hiệu và embedding được đánh giá thăm dò. Cần hỏi tác giả về thiết bị và firmware theo phiên, phiên bản xuất dữ liệu, cấu hình lấy mẫu/hiệu chuẩn, giao thức ghi và tuyển mẫu phân theo site. Nguyên nhân phần cứng, cơ chế shortcut trong classifier và khả năng tổng quát hóa ngoài nguồn cần dữ liệu bổ sung. [Bảng liên hệ nguồn và nhãn](../data_audit_v3/source_label_contingency.csv)
+{evidence}
+
+Để tách cơ chế shortcut khỏi khác biệt kỹ thuật và tuyển mẫu, cần metadata thiết bị theo phiên, phiên bản xuất, cấu hình lấy mẫu/hiệu chuẩn, giao thức ghi và cohort độc lập có đủ hai nhãn theo nguồn. Chênh lệch probe giữa T0/T1/T2 mô tả mức độ dễ đọc nguồn, còn độ nhạy T4 mô tả quyết định khi can thiệp đầu vào.
 
 ## 6. Hướng nghiên cứu tiếp theo
 

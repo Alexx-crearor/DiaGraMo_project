@@ -120,11 +120,12 @@ def outputs():
     status = json.loads(status_path.read_text())
     counts = {name:sum(done(name, f) for f in range(6)) for name in NAMES}
     probe = LOCAL/'phase2_probe_status.json'
+    probe_status = json.loads(probe.read_text()) if probe.is_file() else {}
+    complete = sum(counts.values()) == 12 and all(probe_status.get(name) == 'complete' for name in ('quality', 'T0', *NAMES))
     queue = json.loads(PHASE.read_text()) if PHASE.is_file() else {}
     worker = owner(GPU_LOCAL/'gpu_worker.lock')
     status['phase2'] = dict(**counts, complete_fits=sum(counts.values()), planned_fits=12,
-        state='COMPLETE' if sum(counts.values()) == 12 else 'PARTIAL',
-        probe=json.loads(probe.read_text()) if probe.is_file() else {},
+        state='COMPLETE' if complete else 'PARTIAL', probe=probe_status,
         stroke_participants=len(list((LOCAL/'phase2_strokes').glob('*.npz'))),
         gpu_pid=worker.pid if worker is not None else None, queue=queue, updated_at_bangkok=today())
     write(status_path, status)

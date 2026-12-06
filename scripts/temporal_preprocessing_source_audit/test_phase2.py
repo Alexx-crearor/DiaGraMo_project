@@ -1,12 +1,14 @@
 """Protect participant alignment, interval boundaries and paired decision accounting."""
 import numpy as np
 import pandas as pd
+import pytest
 from sklearn.metrics import balanced_accuracy_score, f1_score
 
 from diagnostics import synthetic
 from phase2_group import changes, summarize
 from phase2_motion import FIELDS, audit_record, histogram
 from phase2_probe import alignment_bank, hard_scores
+from phase2_report import embedding_deltas
 
 
 def test_permutation_stays_within_fold_and_group():
@@ -46,3 +48,18 @@ def test_decision_changes_count_wrong_and_correct_on_same_people():
     assert part.outcome.tolist() == ['corrected','regressed','regressed','unchanged_correct','corrected','corrected']
     row = summarize(part)
     assert (row['corrected'], row['regressed'], row['label_switches']) == (3,2,5)
+
+
+def test_embedding_deltas_match_only_same_probe_scope_and_support():
+    scope = dict(fold='pooled', target='id_school_ppp', group='0', method='logistic', status='complete',
+                 n=109, classes=8, unseen_test=0, accuracy=.31, balanced_accuracy=.24)
+    probe = pd.DataFrame([dict(scope, representation='T0', f1_macro=.23),
+                          dict(scope, representation='T1', f1_macro=.27),
+                          dict(scope, representation='T2', f1_macro=.1, status='pending')])
+    match = embedding_deltas(probe)
+    assert match.representation.tolist() == ['T1']
+    assert match.n.tolist() == [109]
+    np.testing.assert_allclose(match.delta_f1_macro, [.04])
+    probe.loc[1, 'n'] = 108
+    with pytest.raises(ValueError, match='identical support'):
+        embedding_deltas(probe)

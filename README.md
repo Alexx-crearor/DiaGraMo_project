@@ -8,6 +8,7 @@ Project giữ bản tái lập bốn nhánh Kinematic, MOMENT, GAF, CWT cùng c�
 - [Tiến độ tuần 16–22/11/2026](docs/weekly_reports/2026-11-16_to_2026-11-22/WEEKLY_PROGRESS_VI.md) và [nội dung 11 slides](docs/weekly_reports/2026-11-16_to_2026-11-22/PRESENTATION_CONTENT_VI.md).
 - [Baseline Kinematic và 168 kết quả tái lập](results/cv/summary.csv).
 - [Kiến trúc Temporal thực tế](docs/research/ARCHITECTURE_EVOLUTION.md) và [locked six-fold study](results/raw_temporal_v2/locked_study/LOCKED_RESEARCH_REPORT_VI.md).
+- [Hai baseline DiaGraMo và đối chiếu Motor-aware Temporal](results/motor_temporal_followup/PROTOCOL_VI.md).
 - [Data Audit V3](results/data_audit_v3/COMPREHENSIVE_DATA_AUDIT_VI.md) và [provenance/clinical target](results/provenance_verification/DATASET_PROVENANCE_VERIFICATION_VI.md).
 - [Khảo sát compatibility Slovak](results/external_validation/EXTERNAL_VALIDATION_RESEARCH_REPORT_VI.md) và [opaque benchmark B0–B4](results/native_channel_research/NATIVE_CHANNEL_TEMPORAL_RESEARCH_REPORT_VI.md).
 - [Quyết định và kế hoạch tiếp theo](docs/weekly_reports/2026-11-16_to_2026-11-22/NEXT_WEEK_PLAN_VI.md).
@@ -33,10 +34,13 @@ Stratified6-Fold theo participant, seed42; mọi fit preprocessing chỉ trong T
 
 ## Kết quả nghiên cứu hiện tại
 
+Kinematic LightGBM là baseline chính của DiaGraMo. Temporal T2 là baseline chuỗi thời gian cho đối chiếu Motor-aware.
+
 | Cohort và protocol | Model | Macro-F1 OOF |
 |---|---|---:|
 | DiaGraMo258, sáu folds | Kinematic LightGBM | 0,847163 |
-| DiaGraMo258, sáu folds | Stroke Temporal | 0,713178 |
+| DiaGraMo258, sáu folds | Temporal T2 | 0,732071 |
+| DiaGraMo258, sáu folds | Stroke Temporal T0 | 0,713178 |
 | DiaGraMo258, sáu folds | Fixed50 probability fusion | 0,840681 |
 | Slovak120, năm folds | Statistical LightGBM B2 | 0,932413 |
 | Slovak120, năm folds | Ordered CNN B3 | 0,941337 |

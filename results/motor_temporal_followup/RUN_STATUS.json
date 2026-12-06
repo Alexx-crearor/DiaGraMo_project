@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETED",
+  "complete_folds": 6,
+  "participants": 258,
+  "folds": [
+    {
+      "fold": 0,
+      "status": "COMPLETED",
+      "epoch": 28
+    },
+    {
+      "fold": 1,
+      "status": "COMPLETED",
+      "epoch": 28
+    },
+    {
+      "fold": 2,
+      "status": "COMPLETED",
+      "epoch": 28
+    },
+    {
+      "fold": 3,
+      "status": "COMPLETED",
+      "epoch": 28
+    },
+    {
+      "fold": 4,
+      "status": "COMPLETED",
+      "epoch": 28
+    },
+    {
+      "fold": 5,
+      "status": "COMPLETED",
+      "epoch": 28
+    }
+  ]
+}

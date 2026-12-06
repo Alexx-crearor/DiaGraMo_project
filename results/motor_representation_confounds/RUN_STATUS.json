@@ -1,0 +1,72 @@
+{
+  "A": {
+    "status": "COMPLETED",
+    "replicates_per_condition": 99,
+    "seed": 42003,
+    "baseline_exact": true,
+    "site_exact": {
+      "status": "COMPLETED",
+      "assignments": 48,
+      "reused": 43
+    }
+  },
+  "B": {
+    "status": "COMPLETED",
+    "historical": {
+      "status": "COMPLETED",
+      "oof_replayed": true,
+      "folds": 18,
+      "limitation": "T1/T2 outer checkpoints have final metrics only; gradients reconstructed on the head, not historical updates"
+    },
+    "development_reference": {
+      "status": "COMPLETED",
+      "epoch": 28,
+      "best_epoch": 24,
+      "signature": "22ae84fb70a0c08fec1e78fb70e5ab0645766e5b1430d95a3853bdab03dfd9ef"
+    }
+  },
+  "C": {
+    "status": "COMPLETED",
+    "motor_cache": {
+      "status": "COMPLETED",
+      "participants": 258,
+      "recordings": 3612,
+      "signature": "a090b949c470894b244110f14c974364528b9be295f81e8d20174809fa550855"
+    },
+    "motor_development": {
+      "status": "COMPLETED",
+      "epoch": 28,
+      "best_epoch": 24,
+      "signature": "3a7dd30e989b5c2d6adbffc2ee199303aeb558932e7277f112ea401bbcebd64e"
+    }
+  },
+  "D": {
+    "status": "COMPLETED",
+    "n_by_model": {
+      "T0": 258,
+      "T2": 258,
+      "T2_reference": 43,
+      "motor_raw": 43
+    },
+    "identity_max_abs_error": {
+      "T0": 1.7750236269709063e-07,
+      "T2": 3.4030784956673443e-07,
+      "T2_reference": 1.3738470533430913e-07,
+      "motor_raw": 1.1469653149465131e-07
+    },
+    "protocol": "translation +10/-10, scale 0.98, clock 1.005, pressure 0.98; one-at-a-time signals"
+  },
+  "E": {
+    "status": "COMPLETED"
+  },
+  "phase_scope": "exploratory",
+  "historical_base": "5340c6a",
+  "updated_at_bangkok": "2026-12-06T16:44:50+07:00",
+  "gpu_pid": null,
+  "queue": {
+    "status": "COMPLETED",
+    "stage": "E_report"
+  },
+  "reproduce": ".venv\\Scripts\\python.exe scripts/motor_representation_confounds/run_phase3.py full",
+  "refresh": ".venv\\Scripts\\python.exe scripts/motor_representation_confounds/run_phase3.py outputs"
+}

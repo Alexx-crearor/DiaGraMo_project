@@ -1,0 +1,5 @@
+experiment,reference,mode,source,n,n0,n1,folds,status,metric,value,reference_value,delta,low95,high95,replicates
+motor_raw,T2_reference,one_locked_outer_fold_exploratory,all,43,20,23,1,computed,accuracy,0.7674418604651163,0.7441860465116279,0.023255813953488413,-0.04651162790697683,0.09302325581395354,5000
+motor_raw,T2_reference,one_locked_outer_fold_exploratory,all,43,20,23,1,computed,f1_macro,0.7673160173160173,0.7436314363143631,0.02368458100165416,-0.04795313382269906,0.09951760611737749,5000
+motor_raw,T2_reference,one_locked_outer_fold_exploratory,all,43,20,23,1,computed,auc,0.85,0.8195652173913043,0.0304347826086957,-0.02826086956521734,0.09782608695652173,5000
+motor_raw,T2_reference,one_locked_outer_fold_exploratory,all,43,20,23,1,computed,balanced_accuracy,0.7728260869565218,0.7445652173913043,0.02826086956521745,-0.04347826086956519,0.1032608695652174,5000

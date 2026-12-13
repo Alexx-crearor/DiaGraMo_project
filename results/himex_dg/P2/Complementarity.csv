@@ -1,0 +1,8 @@
+model,corrected,regressed,both_wrong
+GeoArc,20,59,19
+GeoTime,17,73,22
+Kinematic,12,27,27
+Kinematic+GeoArc,17,22,22
+Kinematic+GeoTime,13,24,26
+Kinematic+GeoTime+GeoArc,16,26,23
+inner_selected,14,27,25

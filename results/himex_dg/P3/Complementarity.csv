@@ -1,0 +1,8 @@
+model,corrected,regressed,both_wrong
+Geometry,20,59,19
+Geometry+Hierarchical,16,42,23
+Hierarchical,18,46,21
+Kinematic,12,27,27
+Kinematic+Geometry+Hierarchical,14,30,25
+Kinematic+Hierarchical,10,30,29
+inner_selected,14,24,25

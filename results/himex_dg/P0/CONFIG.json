@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "fixed_threshold": 0.5,
+  "replay_atol": 1e-12,
+  "model": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.05,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 200,
+    "n_jobs": 4,
+    "num_leaves": 15,
+    "objective": null,
+    "random_state": 42,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "verbosity": -1
+  },
+  "protected": {
+    "data/derived/kinematic.npz": "ca91e1a9db290d8af403f9a486e5e7b3f2a298144b0335b8c67179ef8bff1616",
+    "data/derived/schema.json": "e08086adca87e4f2e48ad73606a472cabdcbe69574297a40f9bc06e549aaf94d",
+    "results/cv/fold_assignments.csv": "e1bcee25899c0bd4ce7d3a7c46c5ac0c9a81556840cff20093073d9211fdb2de",
+    "results/cv/kinematic__LightGBM.oof.csv": "3baf053f49e1823aed04b7d3b92570827820ea72f3b75beffa3b52f9e23714b0",
+    "results/cv/settings.json": "214d3e30c2140b6b9f1f162b5ae9a4bb3784c262fcddc744da5810268023769a",
+    "results/data_audit_v3/merged_recording_inventory.csv": "186a3975ea63700e26bac805f886b66f43cd6bdf21d4c64688779f0ac8ab013a"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "inner": "StratifiedKFold(3, shuffle=True, random_state=420+outer_fold)",
+  "thresholds": [
+    0.5,
+    0.45,
+    0.55,
+    0.4,
+    0.6,
+    0.35,
+    0.65,
+    0.3,
+    0.7
+  ],
+  "classifiers": [
+    "LightGBM",
+    "ElasticNet"
+  ],
+  "representations": [
+    "Kinematic",
+    "Geometry",
+    "Hierarchical",
+    "CrossTask",
+    "Kinematic+Geometry",
+    "Kinematic+Hierarchical",
+    "Kinematic+CrossTask",
+    "Geometry+Hierarchical",
+    "Geometry+CrossTask",
+    "Hierarchical+CrossTask",
+    "Kinematic+Geometry+Hierarchical",
+    "Kinematic+Geometry+CrossTask",
+    "Kinematic+Hierarchical+CrossTask",
+    "Geometry+Hierarchical+CrossTask",
+    "Kinematic+Geometry+Hierarchical+CrossTask"
+  ],
+  "code_hash": "4db67669239d8d13c85e399895c979750ee651a84729e831010bab9e976acc61",
+  "weights": {},
+  "candidates": [
+    [
+      "LightGBM",
+      0,
+      48
+    ],
+    [
+      "LightGBM",
+      0,
+      128
+    ],
+    [
+      "LightGBM",
+      1,
+      48
+    ],
+    [
+      "LightGBM",
+      1,
+      128
+    ],
+    [
+      "ElasticNet",
+      0,
+      48
+    ],
+    [
+      "ElasticNet",
+      0,
+      128
+    ],
+    [
+      "ElasticNet",
+      1,
+      48
+    ],
+    [
+      "ElasticNet",
+      1,
+      128
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+model,corrected,regressed,both_wrong
+CrossTask,21,61,18
+Geometry,20,59,19
+Geometry+CrossTask,16,54,23
+Geometry+Hierarchical,16,42,23
+Geometry+Hierarchical+CrossTask,15,51,24
+Hierarchical,18,46,21
+Hierarchical+CrossTask,17,40,22
+Kinematic,12,27,27
+Kinematic+CrossTask,13,29,26
+Kinematic+Geometry,16,26,23
+Kinematic+Geometry+CrossTask,14,30,25
+Kinematic+Geometry+Hierarchical,14,30,25
+Kinematic+Geometry+Hierarchical+CrossTask,14,33,25
+Kinematic+Hierarchical,10,30,29
+Kinematic+Hierarchical+CrossTask,11,27,28
+inner_selected,15,29,24

@@ -1,0 +1,43 @@
+fold,model,term,value
+0,K-Platt,intercept,0.07985181292028687
+0,K-Platt,K,0.5139036472548316
+0,Calibrated stack,intercept,-0.06972462479304191
+0,Calibrated stack,K,0.3837765258866528
+0,Calibrated stack,G,0.0389508472119796
+0,Calibrated stack,H,0.14469473117839693
+0,Calibrated stack,R,0.21763767833971195
+1,K-Platt,intercept,-0.11972801831340196
+1,K-Platt,K,0.599096479770888
+1,Calibrated stack,intercept,-0.18616405372304756
+1,Calibrated stack,K,0.5349242945389512
+1,Calibrated stack,G,0.040921060244491096
+1,Calibrated stack,H,0.04326128680948902
+1,Calibrated stack,R,0.059750969740205585
+2,K-Platt,intercept,-0.012310295074020912
+2,K-Platt,K,0.7835295603622804
+2,Calibrated stack,intercept,-0.17533558794357493
+2,Calibrated stack,K,0.6641790963531785
+2,Calibrated stack,G,0.12280332018037866
+2,Calibrated stack,H,0.09392972215050203
+2,Calibrated stack,R,0.15656752805128069
+3,K-Platt,intercept,-0.05709121293711391
+3,K-Platt,K,0.4326828402934056
+3,Calibrated stack,intercept,-0.16281571017305319
+3,Calibrated stack,K,0.3693171776819946
+3,Calibrated stack,G,0.009218279878738871
+3,Calibrated stack,H,0.06691330018982596
+3,Calibrated stack,R,0.1487397223826024
+4,K-Platt,intercept,-0.03484949132349601
+4,K-Platt,K,0.6092416340798343
+4,Calibrated stack,intercept,-0.16782697313255115
+4,Calibrated stack,K,0.5695638523751273
+4,Calibrated stack,G,0.14653707131113866
+4,Calibrated stack,H,-0.052529142069662735
+4,Calibrated stack,R,0.2757497987373888
+5,K-Platt,intercept,-0.014289737358423127
+5,K-Platt,K,0.5541964700816635
+5,Calibrated stack,intercept,-0.11225431944193588
+5,Calibrated stack,K,0.4657486644497232
+5,Calibrated stack,G,0.15399368500660646
+5,Calibrated stack,H,-0.033720638549369714
+5,Calibrated stack,R,0.12247073531924081

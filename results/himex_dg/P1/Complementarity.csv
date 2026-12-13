@@ -1,0 +1,9 @@
+model,corrected,regressed,both_wrong
+CatBoost,11,19,28
+EBM,12,28,27
+ElasticNet,14,28,25
+LightGBM,3,19,36
+SVM,17,29,22
+TabICL,15,27,24
+TabPFN,14,26,25
+inner_selected,8,17,31

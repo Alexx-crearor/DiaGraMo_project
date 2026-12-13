@@ -1,0 +1,12 @@
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+catboost==1.2.10
+interpret-core==0.7.8
+graphviz==0.21
+tabpfn==2.0.9
+tabicl==2.0.3
+huggingface-hub==2.7.0
+einops==0.8.2
+tqdm==4.70.1
+filelock==4.1.0
+eval-type-backport==0.4.0

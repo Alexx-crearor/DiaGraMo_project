@@ -1,0 +1,6 @@
+check,pass_check
+sample_padding_invariance,True
+person_boundary_invariance,True
+train_only_normalization_poisoned_validation,True
+tail_microbatch_gradient_equivalence,True
+rotation_radius_timing_velocity_invariance,True

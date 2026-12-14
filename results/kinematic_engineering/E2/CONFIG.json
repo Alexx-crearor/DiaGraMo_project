@@ -1,0 +1,10 @@
+{
+  "phase": "E2",
+  "outer_folds": 6,
+  "inner_folds": 3,
+  "threshold": 0.5,
+  "base_commit": "b73a6e7",
+  "budget": null,
+  "inner_seed": "420 + outer fold",
+  "scope": "Ablation kiểm tra từng nhóm riêng và tác động khi bỏ từng nhóm khỏi Kinematic. Các selector fit trong từng lượt Train. Correlation pruning giữ một đại diện theo độ liên hệ nhãn khi |r| ≥0,90. mRMR dùng relevance point-biserial và redundancy Pearson trung bình. Stability xếp theo tần suất trong 32 mẫu con phân tầng. Giới hạn được chọn trong inner CV. Bảng nguồn mô tả phần tổng bình phương giải thích bởi các nguồn có ít nhất năm người, trong từng phạm vi nhãn. Source không được dùng để chọn cột hay dự đoán."
+}

@@ -1,0 +1,10 @@
+{
+  "phase": "E1",
+  "outer_folds": 6,
+  "inner_folds": 3,
+  "threshold": 0.5,
+  "base_commit": "b73a6e7",
+  "budget": 12,
+  "inner_seed": "420 + outer fold",
+  "scope": "Ngân sách cố định 12 thử nghiệm Optuna cho mỗi họ và outer fold, gồm cấu hình tham chiếu ở lượt đầu. LightGBM và XGBoost dùng cấu hình lịch sử, CatBoost dùng cấu hình tham chiếu P1. Optuna TPE chỉ đọc kết quả inner CV. Chọn bằng inner macro-F1 tại ngưỡng 0,5 rồi phá hòa bằng AUC. Quy trình `Inner-selected family` gồm cả quyết định chọn họ."
+}

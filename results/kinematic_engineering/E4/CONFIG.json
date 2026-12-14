@@ -1,0 +1,10 @@
+{
+  "phase": "E4",
+  "outer_folds": 6,
+  "inner_folds": 3,
+  "threshold": 0.5,
+  "base_commit": "b73a6e7",
+  "budget": null,
+  "inner_seed": "420 + outer fold",
+  "scope": "Expert global giữ pipeline LightGBM lịch sử. Tái dùng các expert task/nhóm E3 và thêm các expert Geometry và Hierarchical từ cache thăm dò P4-R. Meta model chỉ fit trên dự đoán inner OOF. So sánh Platt K-only, logistic L2, simplex trọng số không âm tổng bằng 1 và simplex điều chỉnh từng người theo khoảng cách xác suất tới 0,5. Ngưỡng 0,5 cố định. Tất cả phương pháp fusion được đánh giá riêng theo protocol đã khóa."
+}

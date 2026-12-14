@@ -1,0 +1,523 @@
+fold,model,expert,weight
+0,Global Platt,Historical,0.5070958474218388
+0,Global + tasks ridge,Historical,0.022312343198925506
+0,Global + tasks ridge,RCFT-recognition,0.09049366790317863
+0,Global + tasks ridge,RCFT-recall,0.0217928713566238
+0,Global + tasks ridge,dictation,-0.008393196704901826
+0,Global + tasks ridge,big-spiral-fast,0.10795000618145173
+0,Global + tasks ridge,small-spiral-fast,0.021024503320993225
+0,Global + tasks ridge,saw-fast,0.0582166341077766
+0,Global + tasks ridge,upper-loops-fast,-0.08813671763675432
+0,Global + tasks ridge,lower-loops-fast,0.07731873376559434
+0,Global + tasks ridge,rainbow-fast,0.02293635671637858
+0,Global + tasks ridge,combined-loops-fast,-0.1295074081736153
+0,Global + tasks ridge,small-spiral-precise,-0.021237218492456814
+0,Global + tasks ridge,lower-loops-precise,0.014089729162375044
+0,Global + tasks ridge,combined-loops-precise,-0.06652562421802011
+0,Global + tasks ridge,copy,0.18142468281451582
+0,Global + tasks ridge,Writing,0.254932390033846
+0,Global + tasks ridge,RCFT,0.10060650316263238
+0,Global + tasks ridge,Graphomotor,0.24957937268451932
+0,Global + tasks ridge,Fast,-0.013206300292741205
+0,Global + tasks ridge,Precise,0.10284675172096928
+0,Full regularized stack,Historical,-0.02321638612332055
+0,Full regularized stack,RCFT-recognition,0.08513574673393912
+0,Full regularized stack,RCFT-recall,0.039440262036788715
+0,Full regularized stack,dictation,-0.010638343092119036
+0,Full regularized stack,big-spiral-fast,0.09863175772458471
+0,Full regularized stack,small-spiral-fast,-0.008462296221442197
+0,Full regularized stack,saw-fast,0.0661439012454993
+0,Full regularized stack,upper-loops-fast,-0.0852462466009397
+0,Full regularized stack,lower-loops-fast,0.07386262080130984
+0,Full regularized stack,rainbow-fast,0.014233316274528831
+0,Full regularized stack,combined-loops-fast,-0.1202324147078552
+0,Full regularized stack,small-spiral-precise,-0.10672500370330014
+0,Full regularized stack,lower-loops-precise,0.030952621008585424
+0,Full regularized stack,combined-loops-precise,-0.015107473989361598
+0,Full regularized stack,copy,0.133903713882942
+0,Full regularized stack,Writing,0.2562312223241192
+0,Full regularized stack,RCFT,0.07376929136412348
+0,Full regularized stack,Graphomotor,0.14091482635174035
+0,Full regularized stack,Fast,0.030097758073295507
+0,Full regularized stack,Precise,0.11242569736021688
+0,Full regularized stack,Geometry,0.10653855904912732
+0,Full regularized stack,Hierarchical,0.13762980764209576
+0,Constrained weighting,Historical,0.18488581888826067
+0,Constrained weighting,RCFT-recognition,0.0
+0,Constrained weighting,RCFT-recall,5.781232799071095e-17
+0,Constrained weighting,dictation,0.0
+0,Constrained weighting,big-spiral-fast,0.0
+0,Constrained weighting,small-spiral-fast,0.0
+0,Constrained weighting,saw-fast,0.0
+0,Constrained weighting,upper-loops-fast,8.345974447974231e-18
+0,Constrained weighting,lower-loops-fast,1.9087887466375658e-17
+0,Constrained weighting,rainbow-fast,6.3098131218933e-18
+0,Constrained weighting,combined-loops-fast,8.463706733686659e-17
+0,Constrained weighting,small-spiral-precise,7.644525288529264e-18
+0,Constrained weighting,lower-loops-precise,0.0
+0,Constrained weighting,combined-loops-precise,0.0
+0,Constrained weighting,copy,0.08787129025066873
+0,Constrained weighting,Writing,0.31075260602571686
+0,Constrained weighting,RCFT,0.06325252935191215
+0,Constrained weighting,Graphomotor,0.17998177444357308
+0,Constrained weighting,Fast,0.0
+0,Constrained weighting,Precise,0.0
+0,Constrained weighting,Geometry,0.03400466867955113
+0,Constrained weighting,Hierarchical,0.13925131236031774
+0,Confidence-aware fusion,Historical,0.12089692566730095
+0,Confidence-aware fusion,RCFT-recognition,0.0006837430561377137
+0,Confidence-aware fusion,RCFT-recall,0.025067963097238362
+0,Confidence-aware fusion,dictation,1.5841104300431518e-17
+0,Confidence-aware fusion,big-spiral-fast,1.9500392511688502e-17
+0,Confidence-aware fusion,small-spiral-fast,2.3738098346801767e-18
+0,Confidence-aware fusion,saw-fast,0.015217779969736925
+0,Confidence-aware fusion,upper-loops-fast,2.814764599108925e-17
+0,Confidence-aware fusion,lower-loops-fast,1.7742905025254236e-17
+0,Confidence-aware fusion,rainbow-fast,0.0
+0,Confidence-aware fusion,combined-loops-fast,0.0
+0,Confidence-aware fusion,small-spiral-precise,6.267620293208195e-18
+0,Confidence-aware fusion,lower-loops-precise,0.0
+0,Confidence-aware fusion,combined-loops-precise,0.0
+0,Confidence-aware fusion,copy,0.07215243324536064
+0,Confidence-aware fusion,Writing,0.3002524888332742
+0,Confidence-aware fusion,RCFT,0.05599117950054596
+0,Confidence-aware fusion,Graphomotor,0.1966153683416431
+0,Confidence-aware fusion,Fast,8.17217387510949e-18
+0,Confidence-aware fusion,Precise,0.008789527523921585
+0,Confidence-aware fusion,Geometry,0.07582127145853239
+0,Confidence-aware fusion,Hierarchical,0.12851131930630838
+1,Global Platt,Historical,0.5877243129783014
+1,Global + tasks ridge,Historical,0.17097093516450024
+1,Global + tasks ridge,RCFT-recognition,0.18157073584427563
+1,Global + tasks ridge,RCFT-recall,0.09832968542166495
+1,Global + tasks ridge,dictation,0.08234481924797743
+1,Global + tasks ridge,big-spiral-fast,0.04498617595344429
+1,Global + tasks ridge,small-spiral-fast,0.4161794009557596
+1,Global + tasks ridge,saw-fast,-0.10651202172858379
+1,Global + tasks ridge,upper-loops-fast,-0.020428211232034695
+1,Global + tasks ridge,lower-loops-fast,0.37623602868096645
+1,Global + tasks ridge,rainbow-fast,0.19385787653463243
+1,Global + tasks ridge,combined-loops-fast,-0.3135620649927235
+1,Global + tasks ridge,small-spiral-precise,-0.00553048011187728
+1,Global + tasks ridge,lower-loops-precise,0.0762670104077511
+1,Global + tasks ridge,combined-loops-precise,0.29864973473035583
+1,Global + tasks ridge,copy,0.41263965415499876
+1,Global + tasks ridge,Writing,0.06609611250787738
+1,Global + tasks ridge,RCFT,0.1043693729015679
+1,Global + tasks ridge,Graphomotor,-0.11409883529571423
+1,Global + tasks ridge,Fast,0.20366714851960308
+1,Global + tasks ridge,Precise,-0.32513262825510164
+1,Full regularized stack,Historical,0.15253264036954567
+1,Full regularized stack,RCFT-recognition,0.18097042885713205
+1,Full regularized stack,RCFT-recall,0.10596977398949207
+1,Full regularized stack,dictation,0.08249721363754954
+1,Full regularized stack,big-spiral-fast,0.05526853561501495
+1,Full regularized stack,small-spiral-fast,0.42450972888304556
+1,Full regularized stack,saw-fast,-0.10353542098777666
+1,Full regularized stack,upper-loops-fast,-0.030332528989401468
+1,Full regularized stack,lower-loops-fast,0.38009760149381255
+1,Full regularized stack,rainbow-fast,0.20068748903659192
+1,Full regularized stack,combined-loops-fast,-0.30693844523567015
+1,Full regularized stack,small-spiral-precise,-0.017935803270971794
+1,Full regularized stack,lower-loops-precise,0.07109482494550602
+1,Full regularized stack,combined-loops-precise,0.29569230478577446
+1,Full regularized stack,copy,0.4084283828345846
+1,Full regularized stack,Writing,0.07017553431326141
+1,Full regularized stack,RCFT,0.09177784175736965
+1,Full regularized stack,Graphomotor,-0.12393326851284393
+1,Full regularized stack,Fast,0.20790053355402366
+1,Full regularized stack,Precise,-0.3164177563471627
+1,Full regularized stack,Geometry,-0.053342757024233335
+1,Full regularized stack,Hierarchical,0.07018854402602308
+1,Constrained weighting,Historical,0.29845308741789633
+1,Constrained weighting,RCFT-recognition,4.9343269067588826e-17
+1,Constrained weighting,RCFT-recall,0.0
+1,Constrained weighting,dictation,8.792973586575027e-17
+1,Constrained weighting,big-spiral-fast,0.0
+1,Constrained weighting,small-spiral-fast,0.11667112341784093
+1,Constrained weighting,saw-fast,8.765456265445593e-17
+1,Constrained weighting,upper-loops-fast,2.8969688157677096e-17
+1,Constrained weighting,lower-loops-fast,0.08561313753274089
+1,Constrained weighting,rainbow-fast,0.01978365948453127
+1,Constrained weighting,combined-loops-fast,1.441150128264592e-17
+1,Constrained weighting,small-spiral-precise,0.0
+1,Constrained weighting,lower-loops-precise,0.0
+1,Constrained weighting,combined-loops-precise,2.609920268727313e-18
+1,Constrained weighting,copy,0.13756963560908925
+1,Constrained weighting,Writing,0.3367847741111747
+1,Constrained weighting,RCFT,0.0
+1,Constrained weighting,Graphomotor,0.0
+1,Constrained weighting,Fast,0.005124582426726809
+1,Constrained weighting,Precise,0.0
+1,Constrained weighting,Geometry,1.808990729222023e-17
+1,Constrained weighting,Hierarchical,1.3243700928733358e-17
+1,Confidence-aware fusion,Historical,0.16713919957645074
+1,Confidence-aware fusion,RCFT-recognition,0.0
+1,Confidence-aware fusion,RCFT-recall,1.525506338004995e-17
+1,Confidence-aware fusion,dictation,0.0
+1,Confidence-aware fusion,big-spiral-fast,0.0
+1,Confidence-aware fusion,small-spiral-fast,0.17160118117087583
+1,Confidence-aware fusion,saw-fast,0.0
+1,Confidence-aware fusion,upper-loops-fast,0.0
+1,Confidence-aware fusion,lower-loops-fast,0.141144621758446
+1,Confidence-aware fusion,rainbow-fast,0.0725518569493763
+1,Confidence-aware fusion,combined-loops-fast,4.385470732761777e-17
+1,Confidence-aware fusion,small-spiral-precise,1.2622696738220397e-16
+1,Confidence-aware fusion,lower-loops-precise,0.0
+1,Confidence-aware fusion,combined-loops-precise,0.0
+1,Confidence-aware fusion,copy,0.13193073817191284
+1,Confidence-aware fusion,Writing,0.3136868999264839
+1,Confidence-aware fusion,RCFT,0.0019455024464546794
+1,Confidence-aware fusion,Graphomotor,0.0
+1,Confidence-aware fusion,Fast,0.0
+1,Confidence-aware fusion,Precise,5.762492195113093e-17
+1,Confidence-aware fusion,Geometry,0.0
+1,Confidence-aware fusion,Hierarchical,0.0
+2,Global Platt,Historical,0.7596140510680676
+2,Global + tasks ridge,Historical,0.13520965038141533
+2,Global + tasks ridge,RCFT-recognition,0.5267167547527419
+2,Global + tasks ridge,RCFT-recall,0.3770576417821922
+2,Global + tasks ridge,dictation,-0.06624772548068955
+2,Global + tasks ridge,big-spiral-fast,-0.02100770447375815
+2,Global + tasks ridge,small-spiral-fast,-0.0735300956506902
+2,Global + tasks ridge,saw-fast,-0.03600571379306314
+2,Global + tasks ridge,upper-loops-fast,0.012149704528467831
+2,Global + tasks ridge,lower-loops-fast,-0.05037832638121392
+2,Global + tasks ridge,rainbow-fast,-0.00749224151865729
+2,Global + tasks ridge,combined-loops-fast,-0.23674000554739152
+2,Global + tasks ridge,small-spiral-precise,-0.11123862318000617
+2,Global + tasks ridge,lower-loops-precise,0.10225798977365307
+2,Global + tasks ridge,combined-loops-precise,0.06314892725097523
+2,Global + tasks ridge,copy,0.4331660282700127
+2,Global + tasks ridge,Writing,0.16097075339897685
+2,Global + tasks ridge,RCFT,-0.06490962715760654
+2,Global + tasks ridge,Graphomotor,0.24037838795307406
+2,Global + tasks ridge,Fast,0.38063983477899943
+2,Global + tasks ridge,Precise,-0.1314924814236952
+2,Full regularized stack,Historical,0.13873305291366933
+2,Full regularized stack,RCFT-recognition,0.5223696719456976
+2,Full regularized stack,RCFT-recall,0.37833164688050613
+2,Full regularized stack,dictation,-0.06853971356019366
+2,Full regularized stack,big-spiral-fast,-0.00865375014204978
+2,Full regularized stack,small-spiral-fast,-0.06862455102291454
+2,Full regularized stack,saw-fast,-0.03227728348198008
+2,Full regularized stack,upper-loops-fast,0.0096397307045229
+2,Full regularized stack,lower-loops-fast,-0.045358462552545144
+2,Full regularized stack,rainbow-fast,-0.005184122765139505
+2,Full regularized stack,combined-loops-fast,-0.22513217821642134
+2,Full regularized stack,small-spiral-precise,-0.10718083603276114
+2,Full regularized stack,lower-loops-precise,0.09095055349574645
+2,Full regularized stack,combined-loops-precise,0.06088802471388841
+2,Full regularized stack,copy,0.4322240241337525
+2,Full regularized stack,Writing,0.1481069499564809
+2,Full regularized stack,RCFT,-0.07091850313988741
+2,Full regularized stack,Graphomotor,0.22651464414827796
+2,Full regularized stack,Fast,0.3610507249810718
+2,Full regularized stack,Precise,-0.12280892229082283
+2,Full regularized stack,Geometry,0.05047203649239452
+2,Full regularized stack,Hierarchical,-0.0020318835597297074
+2,Constrained weighting,Historical,0.5214237031911793
+2,Constrained weighting,RCFT-recognition,0.10658936662708339
+2,Constrained weighting,RCFT-recall,0.0
+2,Constrained weighting,dictation,1.345914177363402e-16
+2,Constrained weighting,big-spiral-fast,0.0
+2,Constrained weighting,small-spiral-fast,0.0
+2,Constrained weighting,saw-fast,3.551185631363654e-17
+2,Constrained weighting,upper-loops-fast,0.0
+2,Constrained weighting,lower-loops-fast,1.7421350142652822e-17
+2,Constrained weighting,rainbow-fast,0.0
+2,Constrained weighting,combined-loops-fast,8.404684419130795e-17
+2,Constrained weighting,small-spiral-precise,7.532663999932493e-18
+2,Constrained weighting,lower-loops-precise,0.0
+2,Constrained weighting,combined-loops-precise,6.350248357212852e-17
+2,Constrained weighting,copy,0.3265205225004837
+2,Constrained weighting,Writing,1.7624299236814953e-16
+2,Constrained weighting,RCFT,0.04546640768125322
+2,Constrained weighting,Graphomotor,1.0411305471176233e-16
+2,Constrained weighting,Fast,1.7887641780116315e-17
+2,Constrained weighting,Precise,4.2102196159748626e-17
+2,Constrained weighting,Geometry,0.0
+2,Constrained weighting,Hierarchical,2.8358663074073975e-18
+2,Confidence-aware fusion,Historical,0.3125817215413354
+2,Confidence-aware fusion,RCFT-recognition,0.19115836026069588
+2,Confidence-aware fusion,RCFT-recall,0.02999960506198734
+2,Confidence-aware fusion,dictation,0.0
+2,Confidence-aware fusion,big-spiral-fast,0.0
+2,Confidence-aware fusion,small-spiral-fast,1.1526932566004872e-16
+2,Confidence-aware fusion,saw-fast,3.274655843864727e-17
+2,Confidence-aware fusion,upper-loops-fast,0.0
+2,Confidence-aware fusion,lower-loops-fast,0.0
+2,Confidence-aware fusion,rainbow-fast,5.4089909355103916e-17
+2,Confidence-aware fusion,combined-loops-fast,8.785875715174832e-17
+2,Confidence-aware fusion,small-spiral-precise,8.66214537740466e-17
+2,Confidence-aware fusion,lower-loops-precise,7.241459366622385e-17
+2,Confidence-aware fusion,combined-loops-precise,2.550117095673199e-17
+2,Confidence-aware fusion,copy,0.3357528218907509
+2,Confidence-aware fusion,Writing,0.0
+2,Confidence-aware fusion,RCFT,0.00623068830008555
+2,Confidence-aware fusion,Graphomotor,0.07502169172267657
+2,Confidence-aware fusion,Fast,0.01944725896819372
+2,Confidence-aware fusion,Precise,1.9262693890865264e-17
+2,Confidence-aware fusion,Geometry,0.004982566079118803
+2,Confidence-aware fusion,Hierarchical,0.024825286175155538
+3,Global Platt,Historical,0.42772059294573456
+3,Global + tasks ridge,Historical,0.11714971031299039
+3,Global + tasks ridge,RCFT-recognition,0.04463930874627116
+3,Global + tasks ridge,RCFT-recall,0.14477772126193905
+3,Global + tasks ridge,dictation,0.19129120782664372
+3,Global + tasks ridge,big-spiral-fast,0.033894672159111204
+3,Global + tasks ridge,small-spiral-fast,-0.010453332440732849
+3,Global + tasks ridge,saw-fast,0.10017036103081654
+3,Global + tasks ridge,upper-loops-fast,0.29300145626236457
+3,Global + tasks ridge,lower-loops-fast,-0.07631971775771236
+3,Global + tasks ridge,rainbow-fast,-0.05451809632125514
+3,Global + tasks ridge,combined-loops-fast,-0.16731325935375457
+3,Global + tasks ridge,small-spiral-precise,0.08594158179512666
+3,Global + tasks ridge,lower-loops-precise,0.32680866920267754
+3,Global + tasks ridge,combined-loops-precise,-0.1917383483358504
+3,Global + tasks ridge,copy,0.2645712207789913
+3,Global + tasks ridge,Writing,0.02185128324310009
+3,Global + tasks ridge,RCFT,0.3077624570524552
+3,Global + tasks ridge,Graphomotor,0.02801137067936821
+3,Global + tasks ridge,Fast,0.194700779734669
+3,Global + tasks ridge,Precise,-0.14316491507415133
+3,Full regularized stack,Historical,0.11090202141332009
+3,Full regularized stack,RCFT-recognition,0.058754593699136694
+3,Full regularized stack,RCFT-recall,0.14992972492259685
+3,Full regularized stack,dictation,0.19251509688094492
+3,Full regularized stack,big-spiral-fast,0.04936027215221136
+3,Full regularized stack,small-spiral-fast,-0.013915741072854319
+3,Full regularized stack,saw-fast,0.1012682783653735
+3,Full regularized stack,upper-loops-fast,0.30259713429916274
+3,Full regularized stack,lower-loops-fast,-0.07140058919686673
+3,Full regularized stack,rainbow-fast,-0.0629943876966895
+3,Full regularized stack,combined-loops-fast,-0.16788793151233672
+3,Full regularized stack,small-spiral-precise,0.07939215688364895
+3,Full regularized stack,lower-loops-precise,0.32455481152633014
+3,Full regularized stack,combined-loops-precise,-0.19200819152632734
+3,Full regularized stack,copy,0.2660410691827247
+3,Full regularized stack,Writing,0.03276124722957694
+3,Full regularized stack,RCFT,0.29464559532815826
+3,Full regularized stack,Graphomotor,0.023513955369346678
+3,Full regularized stack,Fast,0.19737248990390413
+3,Full regularized stack,Precise,-0.14673593240779362
+3,Full regularized stack,Geometry,0.0568699101631694
+3,Full regularized stack,Hierarchical,-0.05475233111129911
+3,Constrained weighting,Historical,0.20656070559147244
+3,Constrained weighting,RCFT-recognition,9.578163864256903e-17
+3,Constrained weighting,RCFT-recall,0.045719068194372374
+3,Constrained weighting,dictation,0.10182403750308001
+3,Constrained weighting,big-spiral-fast,9.434994120347245e-18
+3,Constrained weighting,small-spiral-fast,0.0
+3,Constrained weighting,saw-fast,0.0
+3,Constrained weighting,upper-loops-fast,0.0022327888936870513
+3,Constrained weighting,lower-loops-fast,0.0
+3,Constrained weighting,rainbow-fast,7.27865999487461e-18
+3,Constrained weighting,combined-loops-fast,5.616241368857798e-17
+3,Constrained weighting,small-spiral-precise,5.008294058877864e-18
+3,Constrained weighting,lower-loops-precise,0.024413898133042414
+3,Constrained weighting,combined-loops-precise,0.0
+3,Constrained weighting,copy,0.1123219113430041
+3,Constrained weighting,Writing,0.20047729359582442
+3,Constrained weighting,RCFT,0.23041406001884884
+3,Constrained weighting,Graphomotor,0.06764704397265092
+3,Constrained weighting,Fast,0.0
+3,Constrained weighting,Precise,1.2933981346336353e-17
+3,Constrained weighting,Geometry,0.0
+3,Constrained weighting,Hierarchical,0.00838919275401745
+3,Confidence-aware fusion,Historical,0.16218733717822434
+3,Confidence-aware fusion,RCFT-recognition,0.0
+3,Confidence-aware fusion,RCFT-recall,0.12901082071420603
+3,Confidence-aware fusion,dictation,0.1211387926645265
+3,Confidence-aware fusion,big-spiral-fast,0.0006376288981369048
+3,Confidence-aware fusion,small-spiral-fast,0.0
+3,Confidence-aware fusion,saw-fast,0.0
+3,Confidence-aware fusion,upper-loops-fast,0.0
+3,Confidence-aware fusion,lower-loops-fast,0.0
+3,Confidence-aware fusion,rainbow-fast,0.0
+3,Confidence-aware fusion,combined-loops-fast,3.623310486822358e-17
+3,Confidence-aware fusion,small-spiral-precise,0.0
+3,Confidence-aware fusion,lower-loops-precise,0.06573983069333157
+3,Confidence-aware fusion,combined-loops-precise,7.600214877476023e-17
+3,Confidence-aware fusion,copy,0.10632826888750928
+3,Confidence-aware fusion,Writing,0.14152390060858294
+3,Confidence-aware fusion,RCFT,0.15391814146260882
+3,Confidence-aware fusion,Graphomotor,0.0
+3,Confidence-aware fusion,Fast,0.11951527889287396
+3,Confidence-aware fusion,Precise,1.9993789203464132e-17
+3,Confidence-aware fusion,Geometry,0.0
+3,Confidence-aware fusion,Hierarchical,1.2466630917688792e-17
+4,Global Platt,Historical,0.5980014282029068
+4,Global + tasks ridge,Historical,0.006570325629840946
+4,Global + tasks ridge,RCFT-recognition,0.44182511422185944
+4,Global + tasks ridge,RCFT-recall,0.17867218495811912
+4,Global + tasks ridge,dictation,0.19166018906315593
+4,Global + tasks ridge,big-spiral-fast,0.12353956120332266
+4,Global + tasks ridge,small-spiral-fast,0.014251854991389033
+4,Global + tasks ridge,saw-fast,0.04560357947389494
+4,Global + tasks ridge,upper-loops-fast,-0.18461397101836488
+4,Global + tasks ridge,lower-loops-fast,0.2879421173300174
+4,Global + tasks ridge,rainbow-fast,-0.12175396102943231
+4,Global + tasks ridge,combined-loops-fast,0.1861212890186394
+4,Global + tasks ridge,small-spiral-precise,0.001976403249471539
+4,Global + tasks ridge,lower-loops-precise,-0.057289535234284594
+4,Global + tasks ridge,combined-loops-precise,-0.384724958887772
+4,Global + tasks ridge,copy,0.4443518130383901
+4,Global + tasks ridge,Writing,0.11737361753278741
+4,Global + tasks ridge,RCFT,0.04117623961408543
+4,Global + tasks ridge,Graphomotor,0.2752969336147879
+4,Global + tasks ridge,Fast,0.21824497308686883
+4,Global + tasks ridge,Precise,0.026346075150854527
+4,Full regularized stack,Historical,-0.016813209484467722
+4,Full regularized stack,RCFT-recognition,0.44151501836489826
+4,Full regularized stack,RCFT-recall,0.18032964947497004
+4,Full regularized stack,dictation,0.17233248523040953
+4,Full regularized stack,big-spiral-fast,0.12408670050093447
+4,Full regularized stack,small-spiral-fast,-0.0017341486053305032
+4,Full regularized stack,saw-fast,0.019105996244862554
+4,Full regularized stack,upper-loops-fast,-0.19048900968406182
+4,Full regularized stack,lower-loops-fast,0.2725400117295127
+4,Full regularized stack,rainbow-fast,-0.14620665202915603
+4,Full regularized stack,combined-loops-fast,0.19919952471819033
+4,Full regularized stack,small-spiral-precise,-0.015868175192389894
+4,Full regularized stack,lower-loops-precise,-0.06629702610843444
+4,Full regularized stack,combined-loops-precise,-0.4363312251315965
+4,Full regularized stack,copy,0.39391597355464436
+4,Full regularized stack,Writing,0.15922106590073648
+4,Full regularized stack,RCFT,0.010197520519018736
+4,Full regularized stack,Graphomotor,0.2844724699058409
+4,Full regularized stack,Fast,0.22620239369330383
+4,Full regularized stack,Precise,0.023076511345195568
+4,Full regularized stack,Geometry,0.1619680030634873
+4,Full regularized stack,Hierarchical,0.005232208892705657
+4,Constrained weighting,Historical,0.35850113362633335
+4,Constrained weighting,RCFT-recognition,0.14615858670790996
+4,Constrained weighting,RCFT-recall,0.0
+4,Constrained weighting,dictation,1.7906255329132228e-16
+4,Constrained weighting,big-spiral-fast,0.0
+4,Constrained weighting,small-spiral-fast,0.0
+4,Constrained weighting,saw-fast,2.1779334656276197e-18
+4,Constrained weighting,upper-loops-fast,5.2684390528033413e-17
+4,Constrained weighting,lower-loops-fast,0.1036358117385498
+4,Constrained weighting,rainbow-fast,1.1917118293157565e-17
+4,Constrained weighting,combined-loops-fast,4.8282360301152814e-17
+4,Constrained weighting,small-spiral-precise,0.0
+4,Constrained weighting,lower-loops-precise,0.0
+4,Constrained weighting,combined-loops-precise,0.0
+4,Constrained weighting,copy,0.13612611106519093
+4,Constrained weighting,Writing,0.21626883820669873
+4,Constrained weighting,RCFT,1.3813201545586316e-17
+4,Constrained weighting,Graphomotor,3.7790798458224237e-17
+4,Constrained weighting,Fast,9.319120013162856e-17
+4,Constrained weighting,Precise,0.0
+4,Constrained weighting,Geometry,0.03930951865531725
+4,Constrained weighting,Hierarchical,0.0
+4,Confidence-aware fusion,Historical,0.3000650585088803
+4,Confidence-aware fusion,RCFT-recognition,0.1509303661989927
+4,Confidence-aware fusion,RCFT-recall,3.648382662061085e-17
+4,Confidence-aware fusion,dictation,0.07883246126280792
+4,Confidence-aware fusion,big-spiral-fast,0.0
+4,Confidence-aware fusion,small-spiral-fast,4.544331762019321e-19
+4,Confidence-aware fusion,saw-fast,2.608861477543245e-17
+4,Confidence-aware fusion,upper-loops-fast,0.0
+4,Confidence-aware fusion,lower-loops-fast,0.1763481228659904
+4,Confidence-aware fusion,rainbow-fast,1.0305892220890435e-16
+4,Confidence-aware fusion,combined-loops-fast,0.0
+4,Confidence-aware fusion,small-spiral-precise,5.0057529600361014e-17
+4,Confidence-aware fusion,lower-loops-precise,3.175950035729999e-18
+4,Confidence-aware fusion,combined-loops-precise,8.38012046366042e-18
+4,Confidence-aware fusion,copy,0.20914527350217063
+4,Confidence-aware fusion,Writing,0.050250155239619995
+4,Confidence-aware fusion,RCFT,1.4412689114005547e-17
+4,Confidence-aware fusion,Graphomotor,0.0
+4,Confidence-aware fusion,Fast,0.03442856242153806
+4,Confidence-aware fusion,Precise,0.0
+4,Confidence-aware fusion,Geometry,3.0387306982748025e-17
+4,Confidence-aware fusion,Hierarchical,7.821925751419836e-18
+5,Global Platt,Historical,0.5454202102539973
+5,Global + tasks ridge,Historical,0.09713568849011203
+5,Global + tasks ridge,RCFT-recognition,0.276363330111741
+5,Global + tasks ridge,RCFT-recall,0.23170642494559007
+5,Global + tasks ridge,dictation,0.008723881068728043
+5,Global + tasks ridge,big-spiral-fast,-0.0722440971580134
+5,Global + tasks ridge,small-spiral-fast,0.15328723458121357
+5,Global + tasks ridge,saw-fast,-0.23449859202202478
+5,Global + tasks ridge,upper-loops-fast,0.2250249952610962
+5,Global + tasks ridge,lower-loops-fast,0.1577556030547319
+5,Global + tasks ridge,rainbow-fast,0.006010761995749893
+5,Global + tasks ridge,combined-loops-fast,-0.08988949099992766
+5,Global + tasks ridge,small-spiral-precise,0.1017710700997671
+5,Global + tasks ridge,lower-loops-precise,0.37277768956124724
+5,Global + tasks ridge,combined-loops-precise,0.07757441446286863
+5,Global + tasks ridge,copy,0.30436780638370203
+5,Global + tasks ridge,Writing,0.11055497309454408
+5,Global + tasks ridge,RCFT,-0.08940928832502032
+5,Global + tasks ridge,Graphomotor,0.14863597667919423
+5,Global + tasks ridge,Fast,-0.004599959232289847
+5,Global + tasks ridge,Precise,-0.3535673221851014
+5,Full regularized stack,Historical,0.05470718896483926
+5,Full regularized stack,RCFT-recognition,0.2684836937190853
+5,Full regularized stack,RCFT-recall,0.2662119493808822
+5,Full regularized stack,dictation,-0.009991785414722716
+5,Full regularized stack,big-spiral-fast,-0.10356316614141414
+5,Full regularized stack,small-spiral-fast,0.17688598175093984
+5,Full regularized stack,saw-fast,-0.2599222615011605
+5,Full regularized stack,upper-loops-fast,0.23985662726256762
+5,Full regularized stack,lower-loops-fast,0.1488407985270472
+5,Full regularized stack,rainbow-fast,-0.019890005582378634
+5,Full regularized stack,combined-loops-fast,-0.07768944235957637
+5,Full regularized stack,small-spiral-precise,0.08267947225351731
+5,Full regularized stack,lower-loops-precise,0.3682927847146293
+5,Full regularized stack,combined-loops-precise,0.08364673532250515
+5,Full regularized stack,copy,0.28740108486822336
+5,Full regularized stack,Writing,0.12253286629384118
+5,Full regularized stack,RCFT,-0.09175627887434415
+5,Full regularized stack,Graphomotor,0.13692354054306763
+5,Full regularized stack,Fast,-0.0258650022276044
+5,Full regularized stack,Precise,-0.36049686601337627
+5,Full regularized stack,Geometry,0.20683761232858
+5,Full regularized stack,Hierarchical,-0.019447826144989175
+5,Constrained weighting,Historical,0.3921587516762524
+5,Constrained weighting,RCFT-recognition,0.0
+5,Constrained weighting,RCFT-recall,0.0
+5,Constrained weighting,dictation,0.0
+5,Constrained weighting,big-spiral-fast,1.8499940721862767e-17
+5,Constrained weighting,small-spiral-fast,3.4891828196246394e-17
+5,Constrained weighting,saw-fast,0.0
+5,Constrained weighting,upper-loops-fast,0.08771998523579136
+5,Constrained weighting,lower-loops-fast,0.039678130249174916
+5,Constrained weighting,rainbow-fast,0.0
+5,Constrained weighting,combined-loops-fast,3.812759993387623e-17
+5,Constrained weighting,small-spiral-precise,0.0
+5,Constrained weighting,lower-loops-precise,0.03213529097922082
+5,Constrained weighting,combined-loops-precise,1.8532975006805685e-17
+5,Constrained weighting,copy,0.22484156817523174
+5,Constrained weighting,Writing,0.112284003252889
+5,Constrained weighting,RCFT,2.654082449014784e-17
+5,Constrained weighting,Graphomotor,0.0
+5,Constrained weighting,Fast,7.008668242937301e-18
+5,Constrained weighting,Precise,0.0
+5,Constrained weighting,Geometry,0.1111822704314401
+5,Constrained weighting,Hierarchical,0.0
+5,Confidence-aware fusion,Historical,0.3094267849467312
+5,Confidence-aware fusion,RCFT-recognition,0.038178597435850205
+5,Confidence-aware fusion,RCFT-recall,0.024138648824986106
+5,Confidence-aware fusion,dictation,0.01298621283691744
+5,Confidence-aware fusion,big-spiral-fast,1.432163307217571e-17
+5,Confidence-aware fusion,small-spiral-fast,6.950328848695161e-18
+5,Confidence-aware fusion,saw-fast,9.472920020560556e-17
+5,Confidence-aware fusion,upper-loops-fast,0.09517612910739841
+5,Confidence-aware fusion,lower-loops-fast,0.07516113539361936
+5,Confidence-aware fusion,rainbow-fast,0.022141010521973613
+5,Confidence-aware fusion,combined-loops-fast,1.2176945649727822e-17
+5,Confidence-aware fusion,small-spiral-precise,0.0
+5,Confidence-aware fusion,lower-loops-precise,0.0354526102622082
+5,Confidence-aware fusion,combined-loops-precise,0.0
+5,Confidence-aware fusion,copy,0.31672068151950045
+5,Confidence-aware fusion,Writing,0.0
+5,Confidence-aware fusion,RCFT,0.0
+5,Confidence-aware fusion,Graphomotor,0.0
+5,Confidence-aware fusion,Fast,9.112634556445939e-17
+5,Confidence-aware fusion,Precise,0.0
+5,Confidence-aware fusion,Geometry,0.0686611572083441
+5,Confidence-aware fusion,Hierarchical,0.0019570319424709235

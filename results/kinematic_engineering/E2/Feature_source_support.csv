@@ -1,0 +1,7 @@
+source,label_scope,eligible_sources,n,estimable
+id_city,all,12,250,True
+id_city,0,1,115,False
+id_city,1,12,135,True
+id_school_ppp,all,21,227,True
+id_school_ppp,0,8,109,True
+id_school_ppp,1,12,107,True

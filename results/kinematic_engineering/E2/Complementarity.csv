@@ -1,0 +1,29 @@
+model,corrected,regressed,both_wrong
+Historical,0,0,39
+Without velocity,4,10,35
+Only velocity,19,80,20
+Without acceleration,6,11,33
+Only acceleration,22,74,17
+Without jerk,4,8,35
+Only jerk,21,83,18
+Without peaks,2,7,37
+Only peaks,15,55,24
+Without lifts,4,7,35
+Only lifts,12,54,27
+Without pressure,6,15,33
+Only pressure,14,75,25
+Without orientation,7,13,32
+Only orientation,19,64,20
+Without trajectory,8,19,31
+Only trajectory,12,38,27
+Without curvature,6,13,33
+Only curvature,15,71,24
+Without statistics,7,19,32
+Only statistics,25,59,14
+Without energy,4,15,35
+Only energy,16,62,23
+Without fft,10,20,29
+Only fft,11,33,28
+correlation,6,12,33
+mRMR,8,23,31
+stability,5,23,34

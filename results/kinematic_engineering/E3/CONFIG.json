@@ -1,0 +1,10 @@
+{
+  "phase": "E3",
+  "outer_folds": 6,
+  "inner_folds": 3,
+  "threshold": 0.5,
+  "base_commit": "b73a6e7",
+  "budget": null,
+  "inner_seed": "420 + outer fold",
+  "scope": "Đánh giá 14 expert theo task, năm expert theo nhóm task, quy trình chọn expert bằng inner CV và logistic L2 fit trên logits inner OOF của 14 task. Early fusion đủ 1.036 chiều là đối chứng lịch sử."
+}

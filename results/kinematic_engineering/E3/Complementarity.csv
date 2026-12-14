@@ -1,0 +1,23 @@
+model,corrected,regressed,both_wrong
+Historical,0,0,39
+RCFT-recognition,20,60,19
+RCFT-recall,20,76,19
+dictation,16,59,23
+big-spiral-fast,24,89,15
+small-spiral-fast,22,87,17
+saw-fast,20,93,19
+upper-loops-fast,18,84,21
+lower-loops-fast,16,75,23
+rainbow-fast,20,88,19
+combined-loops-fast,15,100,24
+small-spiral-precise,15,79,24
+lower-loops-precise,22,82,17
+combined-loops-precise,15,81,24
+copy,14,37,25
+Writing,16,32,23
+RCFT,21,65,18
+Graphomotor,18,53,21
+Fast,18,57,21
+Precise,17,65,22
+Inner-selected expert,17,37,22
+Task stacking,12,26,27

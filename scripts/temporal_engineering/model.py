@@ -7,6 +7,8 @@ from torch.nn import functional as F
 from panels import normalizer
 from study import np
 
+CONVOLUTION_OVERRIDE=None
+
 
 @dataclass(frozen=True)
 class Recipe:
@@ -29,6 +31,16 @@ class Recipe:
     augmentation: bool = False
 
 
+def convolution(layer,x,gemm):
+    if not gemm:
+        return layer(x)
+    padding=layer.padding[0]
+    width=layer.kernel_size[0]
+    patches=F.pad(x,(padding,padding)).unfold(-1,width,layer.stride[0])
+    patches=patches.transpose(1,2).flatten(2)
+    return F.linear(patches,layer.weight.flatten(1),layer.bias).transpose(1,2).contiguous()
+
+
 class WindowEncoder(nn.Module):
     def __init__(self, recipe):
         super().__init__()
@@ -39,13 +51,17 @@ class WindowEncoder(nn.Module):
         self.token_count = recipe.tokens
         self.position = nn.Parameter(torch.zeros(recipe.tokens,d))
         self.scorer = nn.Linear(d,1)
+        self.force_gemm = False
         nn.init.normal_(self.position,std=.02)
 
     def feature_map(self, x, mask):
         clean = x.masked_fill(~mask[:,None],0.)
         valid = mask[:,::self.stride]
-        h = F.gelu(self.first(clean)).masked_fill(~valid[:,None],0.)
-        h = (h + F.gelu(self.second(h))).masked_fill(~valid[:,None],0.)
+        gemm=self.force_gemm or (x.is_cuda and valid.numel()>24000)
+        if CONVOLUTION_OVERRIDE is not None:
+            gemm=CONVOLUTION_OVERRIDE=='gemm'
+        h = F.gelu(convolution(self.first,clean,gemm)).masked_fill(~valid[:,None],0.)
+        h = (h + F.gelu(convolution(self.second,h,gemm))).masked_fill(~valid[:,None],0.)
         return h,valid
 
     def forward(self,x,mask):

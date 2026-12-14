@@ -18,7 +18,8 @@ MICRO = json.loads(SPEED.read_text())['selected'] if SPEED.is_file() else 2
 
 
 def training_stamp():
-    return signature([MICRO, *[sha(p) for p in [Path(__file__), Path(__file__).with_name('model.py'),
+    from model import CONVOLUTION_OVERRIDE
+    return signature([MICRO, CONVOLUTION_OVERRIDE, *[sha(p) for p in [Path(__file__), Path(__file__).with_name('model.py'),
                                               Path(__file__).with_name('panels.py'),ROOT/'results/cv/fold_assignments.csv']]])
 
 

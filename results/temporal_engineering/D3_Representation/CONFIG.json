@@ -1,0 +1,52 @@
+{
+  "screen_epochs": 5,
+  "finalist_epochs": 10,
+  "finalists": 3,
+  "candidates": {
+    "reference": {},
+    "window64": {
+      "window": 64
+    },
+    "window256": {
+      "window": 256
+    },
+    "windows per task 12": {
+      "window_count": 12
+    },
+    "tokens2": {
+      "tokens": 2
+    },
+    "tokens8": {
+      "tokens": 8
+    },
+    "tokens16": {
+      "tokens": 16
+    },
+    "stride2": {
+      "stride": 2
+    },
+    "stride8": {
+      "stride": 8
+    },
+    "mean pool": {
+      "pool": "mean"
+    },
+    "max pool": {
+      "pool": "max"
+    },
+    "without pressure": {
+      "channels": "no_pressure"
+    },
+    "without derivatives": {
+      "channels": "no_derivatives"
+    },
+    "without explicit clock": {
+      "channels": "no_explicit_clock"
+    },
+    "rigid rotation and pressure gain": {
+      "augmentation": true
+    }
+  },
+  "outer": 6,
+  "inner": 3
+}

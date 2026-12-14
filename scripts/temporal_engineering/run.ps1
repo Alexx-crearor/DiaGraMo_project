@@ -69,8 +69,11 @@ if ($Queue -eq 'Scaling') {
         Run tuning
     }
     Save-Phase D2 @('tuning.py','train.py','model.py','throughput.py','study.py','run.ps1')
-    if (!(Test-Path 'results/temporal_engineering/D3_Representation/RUN_STATUS.json')) { Run representation }
-    Save-Phase D3_Representation @('representation.py')
+    if (!(Test-Path 'results/temporal_engineering/D3_Representation/RUN_STATUS.json')) {
+        if (!(Test-Path "$local/long_window_pilot.json")) { Run long_window_profile }
+        Run representation
+    }
+    Save-Phase D3_Representation @('representation.py','long_window_profile.py','model.py','train.py','run.ps1')
     if (!(Test-Path 'results/temporal_engineering/D4/RUN_STATUS.json')) { Run self_supervised }
     Save-Phase D4 @('self_supervised.py')
 }

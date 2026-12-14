@@ -1,0 +1,5 @@
+model,corrected,regressed,both_wrong
+T0,25,60,14
+T2,22,52,17
+Duration-aware,17,40,22
+Representation selected,25,74,14

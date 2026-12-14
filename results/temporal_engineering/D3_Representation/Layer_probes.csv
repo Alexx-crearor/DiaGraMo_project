@@ -1,0 +1,31 @@
+stage,target,train_items,validation_items,r2
+Strided input,Pressure mean,10614,5358,0.999752938747406
+Strided input,Speed mean,10614,5358,0.9996019005775452
+Strided input,Ax mean,10614,5358,0.6205761432647705
+Strided input,Ay mean,10614,5358,0.6940584182739258
+Strided input,Log sample count,10614,5358,0.5180501937866211
+CNN temporal mean,Pressure mean,10614,5358,0.9592413306236267
+CNN temporal mean,Speed mean,10614,5358,0.9680201411247253
+CNN temporal mean,Ax mean,10614,5358,0.4793822765350342
+CNN temporal mean,Ay mean,10614,5358,0.4496665596961975
+CNN temporal mean,Log sample count,10614,5358,0.31125807762145996
+Token map,Pressure mean,10614,5358,0.9472802877426147
+Token map,Speed mean,10614,5358,0.9619249105453491
+Token map,Ax mean,10614,5358,0.6912655234336853
+Token map,Ay mean,10614,5358,0.7320743799209595
+Token map,Log sample count,10614,5358,0.9080328941345215
+Window pooled,Pressure mean,10614,5358,0.9517979025840759
+Window pooled,Speed mean,10614,5358,0.9589168429374695
+Window pooled,Ax mean,10614,5358,0.43803107738494873
+Window pooled,Ay mean,10614,5358,0.421684205532074
+Window pooled,Log sample count,10614,5358,0.3359377384185791
+Task pooled,Pressure mean,2002,1008,0.7989711761474609
+Task pooled,Speed mean,2002,1008,0.8894569873809814
+Task pooled,Ax mean,2002,1008,0.08244526386260986
+Task pooled,Ay mean,2002,1008,0.12876993417739868
+Task pooled,Log sample count,2002,1008,0.46514981985092163
+Participant pooled,Pressure mean,143,72,0.43561381101608276
+Participant pooled,Speed mean,143,72,0.31889909505844116
+Participant pooled,Ax mean,143,72,-0.045626163482666016
+Participant pooled,Ay mean,143,72,-0.08530879020690918
+Participant pooled,Log sample count,143,72,0.38534629344940186

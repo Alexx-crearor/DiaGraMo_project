@@ -1,0 +1,9 @@
+model,corrected,regressed,both_wrong
+Grid,10,13,29
+Clock,13,11,26
+Grid + Clock ordinal and modulation,11,13,28
+Clock + Grid ordinal and modulation,13,14,26
+Grid + Clock Nonlinear,11,14,28
+Grid + Clock Modulation,11,11,28
+Grid rounded 10 digits,12,14,27
+Clock rounded 10 digits,12,13,27

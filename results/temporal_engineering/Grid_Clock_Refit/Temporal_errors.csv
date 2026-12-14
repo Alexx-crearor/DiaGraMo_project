@@ -1,0 +1,25 @@
+model,reference_model,corrected,regressed,both_wrong
+Grid,T0,55,23,19
+Grid,T2,50,23,19
+Grid,Duration-aware,37,17,25
+Clock,T0,56,19,18
+Clock,T2,51,19,18
+Clock,Duration-aware,42,17,20
+Grid + Clock ordinal and modulation,T0,55,22,19
+Grid + Clock ordinal and modulation,T2,51,23,18
+Grid + Clock ordinal and modulation,Duration-aware,41,20,21
+Clock + Grid ordinal and modulation,T0,56,22,18
+Clock + Grid ordinal and modulation,T2,51,22,18
+Clock + Grid ordinal and modulation,Duration-aware,39,17,23
+Grid + Clock Nonlinear,T0,55,23,19
+Grid + Clock Nonlinear,T2,51,24,18
+Grid + Clock Nonlinear,Duration-aware,39,19,23
+Grid + Clock Modulation,T0,57,22,17
+Grid + Clock Modulation,T2,52,22,17
+Grid + Clock Modulation,Duration-aware,40,17,22
+Grid rounded 10 digits,T0,56,23,18
+Grid rounded 10 digits,T2,51,23,18
+Grid rounded 10 digits,Duration-aware,38,17,24
+Clock rounded 10 digits,T0,55,21,19
+Clock rounded 10 digits,T2,51,22,18
+Clock rounded 10 digits,Duration-aware,40,18,22

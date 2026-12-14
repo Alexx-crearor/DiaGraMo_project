@@ -1,0 +1,13 @@
+{
+  "budget_per_fold_family": 100,
+  "outer": 6,
+  "inner": 3,
+  "trees": [
+    50,
+    150
+  ],
+  "threshold": 0.5,
+  "early_stop_holdout": 0.2,
+  "patience": 12,
+  "base_commit": "634f6d1"
+}

@@ -1,0 +1,5 @@
+check,passed
+Parameter count unchanged in seven matched-width ablations,True
+Filling invalid samples leaves logits unchanged,True
+Combining independent participants leaves logits unchanged,True
+Flat readout retains 14 task embeddings per participant,True

@@ -1,0 +1,337 @@
+model,recording_size,layer,shape,active,points,all_points,windows,all_windows,parameters
+Pooled32,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Pooled32,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Pooled32,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,14882
+Pooled32,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,14882
+Pooled32,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,14882
+Pooled32,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Pooled32,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Pooled32,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Pooled32,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Pooled32,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,14882
+Pooled32,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,14882
+Pooled32,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,14882
+Pooled32,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Pooled32,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Pooled32,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Pooled32,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Pooled32,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,14882
+Pooled32,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,14882
+Pooled32,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,14882
+Pooled32,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Pooled32,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+CNN stride 2,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+CNN stride 2,small,CNN,"(73, 32, 64)",4275,8544,119741,73,1405,14882
+CNN stride 2,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,14882
+CNN stride 2,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,14882
+CNN stride 2,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,14882
+CNN stride 2,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+CNN stride 2,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+CNN stride 2,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+CNN stride 2,median,CNN,"(80, 32, 64)",4355,8704,217645,80,2272,14882
+CNN stride 2,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,14882
+CNN stride 2,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,14882
+CNN stride 2,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,14882
+CNN stride 2,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+CNN stride 2,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+CNN stride 2,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+CNN stride 2,large,CNN,"(83, 32, 64)",4914,9820,446861,83,4352,14882
+CNN stride 2,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,14882
+CNN stride 2,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,14882
+CNN stride 2,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,14882
+CNN stride 2,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+CNN stride 2,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Window tokens 8,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Window tokens 8,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Window tokens 8,small,Window tokens,"(73, 8, 32)",538,8544,119741,73,1405,14882
+Window tokens 8,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,14882
+Window tokens 8,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,14882
+Window tokens 8,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Window tokens 8,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Window tokens 8,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Window tokens 8,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Window tokens 8,median,Window tokens,"(80, 8, 32)",549,8704,217645,80,2272,14882
+Window tokens 8,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,14882
+Window tokens 8,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,14882
+Window tokens 8,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Window tokens 8,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Window tokens 8,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Window tokens 8,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Window tokens 8,large,Window tokens,"(83, 8, 32)",621,9820,446861,83,4352,14882
+Window tokens 8,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,14882
+Window tokens 8,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,14882
+Window tokens 8,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Window tokens 8,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Window tokens 16,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Window tokens 16,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Window tokens 16,small,Window tokens,"(73, 16, 32)",1071,8544,119741,73,1405,14882
+Window tokens 16,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,14882
+Window tokens 16,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,14882
+Window tokens 16,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Window tokens 16,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Window tokens 16,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Window tokens 16,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Window tokens 16,median,Window tokens,"(80, 16, 32)",1093,8704,217645,80,2272,14882
+Window tokens 16,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,14882
+Window tokens 16,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,14882
+Window tokens 16,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Window tokens 16,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Window tokens 16,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Window tokens 16,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Window tokens 16,large,Window tokens,"(83, 16, 32)",1233,9820,446861,83,4352,14882
+Window tokens 16,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,14882
+Window tokens 16,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,14882
+Window tokens 16,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Window tokens 16,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Stroke tokens 4,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Stroke tokens 4,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Stroke tokens 4,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,14882
+Stroke tokens 4,small,Stroke tokens,"(36, 4, 32)",82,8544,119741,73,1405,14882
+Stroke tokens 4,small,Within-task attention,"(18, 16, 32)",82,8544,119741,73,1405,14882
+Stroke tokens 4,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Stroke tokens 4,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Stroke tokens 4,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Stroke tokens 4,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Stroke tokens 4,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,14882
+Stroke tokens 4,median,Stroke tokens,"(42, 4, 32)",93,8704,217645,80,2272,14882
+Stroke tokens 4,median,Within-task attention,"(18, 16, 32)",93,8704,217645,80,2272,14882
+Stroke tokens 4,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Stroke tokens 4,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Stroke tokens 4,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Stroke tokens 4,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Stroke tokens 4,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,14882
+Stroke tokens 4,large,Stroke tokens,"(45, 4, 32)",89,9820,446861,83,4352,14882
+Stroke tokens 4,large,Within-task attention,"(19, 16, 32)",89,9820,446861,83,4352,14882
+Stroke tokens 4,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Stroke tokens 4,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Stroke tokens 8,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Stroke tokens 8,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Stroke tokens 8,small,Window tokens,"(73, 8, 32)",538,8544,119741,73,1405,14882
+Stroke tokens 8,small,Stroke tokens,"(36, 8, 32)",145,8544,119741,73,1405,14882
+Stroke tokens 8,small,Within-task attention,"(18, 32, 32)",145,8544,119741,73,1405,14882
+Stroke tokens 8,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Stroke tokens 8,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Stroke tokens 8,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Stroke tokens 8,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Stroke tokens 8,median,Window tokens,"(80, 8, 32)",549,8704,217645,80,2272,14882
+Stroke tokens 8,median,Stroke tokens,"(42, 8, 32)",146,8704,217645,80,2272,14882
+Stroke tokens 8,median,Within-task attention,"(18, 32, 32)",146,8704,217645,80,2272,14882
+Stroke tokens 8,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Stroke tokens 8,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Stroke tokens 8,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Stroke tokens 8,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Stroke tokens 8,large,Window tokens,"(83, 8, 32)",621,9820,446861,83,4352,14882
+Stroke tokens 8,large,Stroke tokens,"(45, 8, 32)",143,9820,446861,83,4352,14882
+Stroke tokens 8,large,Within-task attention,"(19, 32, 32)",143,9820,446861,83,4352,14882
+Stroke tokens 8,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Stroke tokens 8,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Context 12 strokes,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Context 12 strokes,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Context 12 strokes,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,14882
+Context 12 strokes,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,14882
+Context 12 strokes,small,Within-task attention,"(14, 12, 32)",36,8544,119741,73,1405,14882
+Context 12 strokes,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Context 12 strokes,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Context 12 strokes,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Context 12 strokes,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Context 12 strokes,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,14882
+Context 12 strokes,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,14882
+Context 12 strokes,median,Within-task attention,"(14, 12, 32)",42,8704,217645,80,2272,14882
+Context 12 strokes,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Context 12 strokes,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Context 12 strokes,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Context 12 strokes,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Context 12 strokes,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,14882
+Context 12 strokes,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,14882
+Context 12 strokes,large,Within-task attention,"(14, 12, 32)",45,9820,446861,83,4352,14882
+Context 12 strokes,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Context 12 strokes,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Hidden 64 heads 2,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,48194
+Hidden 64 heads 2,small,CNN,"(73, 64, 32)",2139,8544,119741,73,1405,48194
+Hidden 64 heads 2,small,Window tokens,"(73, 4, 64)",270,8544,119741,73,1405,48194
+Hidden 64 heads 2,small,Stroke tokens,"(36, 1, 64)",36,8544,119741,73,1405,48194
+Hidden 64 heads 2,small,Within-task attention,"(18, 4, 64)",36,8544,119741,73,1405,48194
+Hidden 64 heads 2,small,Task embeddings,"(1, 14, 64)",14,8544,119741,73,1405,48194
+Hidden 64 heads 2,small,Participant readout,"(1, 64)",64,8544,119741,73,1405,48194
+Hidden 64 heads 2,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,48194
+Hidden 64 heads 2,median,CNN,"(80, 64, 32)",2181,8704,217645,80,2272,48194
+Hidden 64 heads 2,median,Window tokens,"(80, 4, 64)",282,8704,217645,80,2272,48194
+Hidden 64 heads 2,median,Stroke tokens,"(42, 1, 64)",42,8704,217645,80,2272,48194
+Hidden 64 heads 2,median,Within-task attention,"(18, 4, 64)",42,8704,217645,80,2272,48194
+Hidden 64 heads 2,median,Task embeddings,"(1, 14, 64)",14,8704,217645,80,2272,48194
+Hidden 64 heads 2,median,Participant readout,"(1, 64)",64,8704,217645,80,2272,48194
+Hidden 64 heads 2,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,48194
+Hidden 64 heads 2,large,CNN,"(83, 64, 32)",2460,9820,446861,83,4352,48194
+Hidden 64 heads 2,large,Window tokens,"(83, 4, 64)",313,9820,446861,83,4352,48194
+Hidden 64 heads 2,large,Stroke tokens,"(45, 1, 64)",45,9820,446861,83,4352,48194
+Hidden 64 heads 2,large,Within-task attention,"(19, 4, 64)",45,9820,446861,83,4352,48194
+Hidden 64 heads 2,large,Task embeddings,"(1, 14, 64)",14,9820,446861,83,4352,48194
+Hidden 64 heads 2,large,Participant readout,"(1, 64)",64,9820,446861,83,4352,48194
+Hidden 128 heads 2,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,170114
+Hidden 128 heads 2,small,CNN,"(73, 128, 32)",2139,8544,119741,73,1405,170114
+Hidden 128 heads 2,small,Window tokens,"(73, 4, 128)",270,8544,119741,73,1405,170114
+Hidden 128 heads 2,small,Stroke tokens,"(36, 1, 128)",36,8544,119741,73,1405,170114
+Hidden 128 heads 2,small,Within-task attention,"(18, 4, 128)",36,8544,119741,73,1405,170114
+Hidden 128 heads 2,small,Task embeddings,"(1, 14, 128)",14,8544,119741,73,1405,170114
+Hidden 128 heads 2,small,Participant readout,"(1, 128)",128,8544,119741,73,1405,170114
+Hidden 128 heads 2,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,170114
+Hidden 128 heads 2,median,CNN,"(80, 128, 32)",2181,8704,217645,80,2272,170114
+Hidden 128 heads 2,median,Window tokens,"(80, 4, 128)",282,8704,217645,80,2272,170114
+Hidden 128 heads 2,median,Stroke tokens,"(42, 1, 128)",42,8704,217645,80,2272,170114
+Hidden 128 heads 2,median,Within-task attention,"(18, 4, 128)",42,8704,217645,80,2272,170114
+Hidden 128 heads 2,median,Task embeddings,"(1, 14, 128)",14,8704,217645,80,2272,170114
+Hidden 128 heads 2,median,Participant readout,"(1, 128)",128,8704,217645,80,2272,170114
+Hidden 128 heads 2,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,170114
+Hidden 128 heads 2,large,CNN,"(83, 128, 32)",2460,9820,446861,83,4352,170114
+Hidden 128 heads 2,large,Window tokens,"(83, 4, 128)",313,9820,446861,83,4352,170114
+Hidden 128 heads 2,large,Stroke tokens,"(45, 1, 128)",45,9820,446861,83,4352,170114
+Hidden 128 heads 2,large,Within-task attention,"(19, 4, 128)",45,9820,446861,83,4352,170114
+Hidden 128 heads 2,large,Task embeddings,"(1, 14, 128)",14,9820,446861,83,4352,170114
+Hidden 128 heads 2,large,Participant readout,"(1, 128)",128,9820,446861,83,4352,170114
+Hidden 32 heads 4,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,14882
+Hidden 32 heads 4,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,14882
+Hidden 32 heads 4,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,14882
+Hidden 32 heads 4,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,14882
+Hidden 32 heads 4,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,14882
+Hidden 32 heads 4,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,14882
+Hidden 32 heads 4,small,Participant readout,"(1, 32)",32,8544,119741,73,1405,14882
+Hidden 32 heads 4,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,14882
+Hidden 32 heads 4,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,14882
+Hidden 32 heads 4,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,14882
+Hidden 32 heads 4,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,14882
+Hidden 32 heads 4,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,14882
+Hidden 32 heads 4,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,14882
+Hidden 32 heads 4,median,Participant readout,"(1, 32)",32,8704,217645,80,2272,14882
+Hidden 32 heads 4,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,14882
+Hidden 32 heads 4,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,14882
+Hidden 32 heads 4,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,14882
+Hidden 32 heads 4,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,14882
+Hidden 32 heads 4,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,14882
+Hidden 32 heads 4,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,14882
+Hidden 32 heads 4,large,Participant readout,"(1, 32)",32,9820,446861,83,4352,14882
+Hidden 64 heads 4,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,48194
+Hidden 64 heads 4,small,CNN,"(73, 64, 32)",2139,8544,119741,73,1405,48194
+Hidden 64 heads 4,small,Window tokens,"(73, 4, 64)",270,8544,119741,73,1405,48194
+Hidden 64 heads 4,small,Stroke tokens,"(36, 1, 64)",36,8544,119741,73,1405,48194
+Hidden 64 heads 4,small,Within-task attention,"(18, 4, 64)",36,8544,119741,73,1405,48194
+Hidden 64 heads 4,small,Task embeddings,"(1, 14, 64)",14,8544,119741,73,1405,48194
+Hidden 64 heads 4,small,Participant readout,"(1, 64)",64,8544,119741,73,1405,48194
+Hidden 64 heads 4,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,48194
+Hidden 64 heads 4,median,CNN,"(80, 64, 32)",2181,8704,217645,80,2272,48194
+Hidden 64 heads 4,median,Window tokens,"(80, 4, 64)",282,8704,217645,80,2272,48194
+Hidden 64 heads 4,median,Stroke tokens,"(42, 1, 64)",42,8704,217645,80,2272,48194
+Hidden 64 heads 4,median,Within-task attention,"(18, 4, 64)",42,8704,217645,80,2272,48194
+Hidden 64 heads 4,median,Task embeddings,"(1, 14, 64)",14,8704,217645,80,2272,48194
+Hidden 64 heads 4,median,Participant readout,"(1, 64)",64,8704,217645,80,2272,48194
+Hidden 64 heads 4,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,48194
+Hidden 64 heads 4,large,CNN,"(83, 64, 32)",2460,9820,446861,83,4352,48194
+Hidden 64 heads 4,large,Window tokens,"(83, 4, 64)",313,9820,446861,83,4352,48194
+Hidden 64 heads 4,large,Stroke tokens,"(45, 1, 64)",45,9820,446861,83,4352,48194
+Hidden 64 heads 4,large,Within-task attention,"(19, 4, 64)",45,9820,446861,83,4352,48194
+Hidden 64 heads 4,large,Task embeddings,"(1, 14, 64)",14,9820,446861,83,4352,48194
+Hidden 64 heads 4,large,Participant readout,"(1, 64)",64,9820,446861,83,4352,48194
+Hidden 128 heads 8,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,170114
+Hidden 128 heads 8,small,CNN,"(73, 128, 32)",2139,8544,119741,73,1405,170114
+Hidden 128 heads 8,small,Window tokens,"(73, 4, 128)",270,8544,119741,73,1405,170114
+Hidden 128 heads 8,small,Stroke tokens,"(36, 1, 128)",36,8544,119741,73,1405,170114
+Hidden 128 heads 8,small,Within-task attention,"(18, 4, 128)",36,8544,119741,73,1405,170114
+Hidden 128 heads 8,small,Task embeddings,"(1, 14, 128)",14,8544,119741,73,1405,170114
+Hidden 128 heads 8,small,Participant readout,"(1, 128)",128,8544,119741,73,1405,170114
+Hidden 128 heads 8,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,170114
+Hidden 128 heads 8,median,CNN,"(80, 128, 32)",2181,8704,217645,80,2272,170114
+Hidden 128 heads 8,median,Window tokens,"(80, 4, 128)",282,8704,217645,80,2272,170114
+Hidden 128 heads 8,median,Stroke tokens,"(42, 1, 128)",42,8704,217645,80,2272,170114
+Hidden 128 heads 8,median,Within-task attention,"(18, 4, 128)",42,8704,217645,80,2272,170114
+Hidden 128 heads 8,median,Task embeddings,"(1, 14, 128)",14,8704,217645,80,2272,170114
+Hidden 128 heads 8,median,Participant readout,"(1, 128)",128,8704,217645,80,2272,170114
+Hidden 128 heads 8,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,170114
+Hidden 128 heads 8,large,CNN,"(83, 128, 32)",2460,9820,446861,83,4352,170114
+Hidden 128 heads 8,large,Window tokens,"(83, 4, 128)",313,9820,446861,83,4352,170114
+Hidden 128 heads 8,large,Stroke tokens,"(45, 1, 128)",45,9820,446861,83,4352,170114
+Hidden 128 heads 8,large,Within-task attention,"(19, 4, 128)",45,9820,446861,83,4352,170114
+Hidden 128 heads 8,large,Task embeddings,"(1, 14, 128)",14,9820,446861,83,4352,170114
+Hidden 128 heads 8,large,Participant readout,"(1, 128)",128,9820,446861,83,4352,170114
+Flat14x32,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,15265
+Flat14x32,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,15265
+Flat14x32,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,15265
+Flat14x32,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,15265
+Flat14x32,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,15265
+Flat14x32,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,15265
+Flat14x32,small,Participant readout,"(1, 448)",448,8544,119741,73,1405,15265
+Flat14x32,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,15265
+Flat14x32,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,15265
+Flat14x32,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,15265
+Flat14x32,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,15265
+Flat14x32,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,15265
+Flat14x32,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,15265
+Flat14x32,median,Participant readout,"(1, 448)",448,8704,217645,80,2272,15265
+Flat14x32,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,15265
+Flat14x32,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,15265
+Flat14x32,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,15265
+Flat14x32,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,15265
+Flat14x32,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,15265
+Flat14x32,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,15265
+Flat14x32,large,Participant readout,"(1, 448)",448,9820,446861,83,4352,15265
+Cross-task + Flat14x32,small,Points,"(73, 21, 128)",8544,8544,119741,73,1405,19553
+Cross-task + Flat14x32,small,CNN,"(73, 32, 32)",2139,8544,119741,73,1405,19553
+Cross-task + Flat14x32,small,Window tokens,"(73, 4, 32)",270,8544,119741,73,1405,19553
+Cross-task + Flat14x32,small,Stroke tokens,"(36, 1, 32)",36,8544,119741,73,1405,19553
+Cross-task + Flat14x32,small,Within-task attention,"(18, 4, 32)",36,8544,119741,73,1405,19553
+Cross-task + Flat14x32,small,Task embeddings,"(1, 14, 32)",14,8544,119741,73,1405,19553
+Cross-task + Flat14x32,small,Participant readout,"(1, 448)",448,8544,119741,73,1405,19553
+Cross-task + Flat14x32,median,Points,"(80, 21, 128)",8704,8704,217645,80,2272,19553
+Cross-task + Flat14x32,median,CNN,"(80, 32, 32)",2181,8704,217645,80,2272,19553
+Cross-task + Flat14x32,median,Window tokens,"(80, 4, 32)",282,8704,217645,80,2272,19553
+Cross-task + Flat14x32,median,Stroke tokens,"(42, 1, 32)",42,8704,217645,80,2272,19553
+Cross-task + Flat14x32,median,Within-task attention,"(18, 4, 32)",42,8704,217645,80,2272,19553
+Cross-task + Flat14x32,median,Task embeddings,"(1, 14, 32)",14,8704,217645,80,2272,19553
+Cross-task + Flat14x32,median,Participant readout,"(1, 448)",448,8704,217645,80,2272,19553
+Cross-task + Flat14x32,large,Points,"(83, 21, 128)",9820,9820,446861,83,4352,19553
+Cross-task + Flat14x32,large,CNN,"(83, 32, 32)",2460,9820,446861,83,4352,19553
+Cross-task + Flat14x32,large,Window tokens,"(83, 4, 32)",313,9820,446861,83,4352,19553
+Cross-task + Flat14x32,large,Stroke tokens,"(45, 1, 32)",45,9820,446861,83,4352,19553
+Cross-task + Flat14x32,large,Within-task attention,"(19, 4, 32)",45,9820,446861,83,4352,19553
+Cross-task + Flat14x32,large,Task embeddings,"(1, 14, 32)",14,9820,446861,83,4352,19553
+Cross-task + Flat14x32,large,Participant readout,"(1, 448)",448,9820,446861,83,4352,19553
+Panel12,small,Points,"(143, 21, 128)",15570,15570,119741,143,1405,14882
+Panel12,small,CNN,"(143, 32, 32)",3906,15570,119741,143,1405,14882
+Panel12,small,Window tokens,"(143, 4, 32)",499,15570,119741,143,1405,14882
+Panel12,small,Stroke tokens,"(62, 1, 32)",62,15570,119741,143,1405,14882
+Panel12,small,Within-task attention,"(22, 4, 32)",62,15570,119741,143,1405,14882
+Panel12,small,Task embeddings,"(1, 14, 32)",14,15570,119741,143,1405,14882
+Panel12,small,Participant readout,"(1, 32)",32,15570,119741,143,1405,14882
+Panel12,median,Points,"(157, 21, 128)",16871,16871,217645,157,2272,14882
+Panel12,median,CNN,"(157, 32, 32)",4232,16871,217645,157,2272,14882
+Panel12,median,Window tokens,"(157, 4, 32)",549,16871,217645,157,2272,14882
+Panel12,median,Stroke tokens,"(70, 1, 32)",70,16871,217645,157,2272,14882
+Panel12,median,Within-task attention,"(22, 4, 32)",70,16871,217645,157,2272,14882
+Panel12,median,Task embeddings,"(1, 14, 32)",14,16871,217645,157,2272,14882
+Panel12,median,Participant readout,"(1, 32)",32,16871,217645,157,2272,14882
+Panel12,large,Points,"(163, 21, 128)",17915,17915,446861,163,4352,14882
+Panel12,large,CNN,"(163, 32, 32)",4496,17915,446861,163,4352,14882
+Panel12,large,Window tokens,"(163, 4, 32)",579,17915,446861,163,4352,14882
+Panel12,large,Stroke tokens,"(79, 1, 32)",79,17915,446861,163,4352,14882
+Panel12,large,Within-task attention,"(25, 4, 32)",79,17915,446861,163,4352,14882
+Panel12,large,Task embeddings,"(1, 14, 32)",14,17915,446861,163,4352,14882
+Panel12,large,Participant readout,"(1, 32)",32,17915,446861,163,4352,14882
+All windows,small,Points,"(1405, 21, 128)",119741,119741,119741,1405,1405,14882
+All windows,small,CNN,"(1405, 32, 32)",30229,119741,119741,1405,1405,14882
+All windows,small,Window tokens,"(1405, 4, 32)",4106,119741,119741,1405,1405,14882
+All windows,small,Stroke tokens,"(775, 1, 32)",775,119741,119741,1405,1405,14882
+All windows,small,Within-task attention,"(202, 4, 32)",775,119741,119741,1405,1405,14882
+All windows,small,Task embeddings,"(1, 14, 32)",14,119741,119741,1405,1405,14882
+All windows,small,Participant readout,"(1, 32)",32,119741,119741,1405,1405,14882
+All windows,median,Points,"(2272, 21, 128)",217645,217645,217645,2272,2272,14882
+All windows,median,CNN,"(2272, 32, 32)",54785,217645,217645,2272,2272,14882
+All windows,median,Window tokens,"(2272, 4, 32)",7292,217645,217645,2272,2272,14882
+All windows,median,Stroke tokens,"(997, 1, 32)",997,217645,217645,2272,2272,14882
+All windows,median,Within-task attention,"(255, 4, 32)",997,217645,217645,2272,2272,14882
+All windows,median,Task embeddings,"(1, 14, 32)",14,217645,217645,2272,2272,14882
+All windows,median,Participant readout,"(1, 32)",32,217645,217645,2272,2272,14882
+All windows,large,Points,"(4352, 21, 128)",446861,446861,446861,4352,4352,14882
+All windows,large,CNN,"(4352, 32, 32)",112285,446861,446861,4352,4352,14882
+All windows,large,Window tokens,"(4352, 4, 32)",14711,446861,446861,4352,4352,14882
+All windows,large,Stroke tokens,"(1511, 1, 32)",1511,446861,446861,4352,4352,14882
+All windows,large,Within-task attention,"(384, 4, 32)",1511,446861,446861,4352,4352,14882
+All windows,large,Task embeddings,"(1, 14, 32)",14,446861,446861,4352,4352,14882
+All windows,large,Participant readout,"(1, 32)",32,446861,446861,4352,4352,14882

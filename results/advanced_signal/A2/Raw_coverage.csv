@@ -1,0 +1,15 @@
+task,valid_strokes,nonpositive_steps,large_gaps
+RCFT-recognition,14769,2029,12465
+RCFT-recall,10760,1942,7462
+dictation,48878,10160,22700
+big-spiral-fast,341,6,98
+small-spiral-fast,319,10,57
+saw-fast,310,6,43
+upper-loops-fast,334,6,57
+lower-loops-fast,537,53,186
+rainbow-fast,361,8,97
+combined-loops-fast,581,60,271
+small-spiral-precise,462,23,175
+lower-loops-precise,484,27,185
+combined-loops-precise,537,29,306
+copy,33571,6924,17724

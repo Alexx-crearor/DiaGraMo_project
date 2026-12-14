@@ -1,0 +1,25 @@
+model,corrected,regressed,both_wrong
+Historical,0,0,39
+Fractional,22,61,17
+K+Fractional,7,11,32
+K+all minus Fractional,11,11,28
+WaveletPacket,17,61,22
+K+WaveletPacket,7,7,32
+K+all minus WaveletPacket,11,18,28
+Modulation,17,76,22
+K+Modulation,5,8,34
+K+all minus Modulation,13,14,26
+SpectralEntropy,15,60,24
+K+SpectralEntropy,2,7,37
+K+all minus SpectralEntropy,11,14,28
+Nonlinear,18,63,21
+K+Nonlinear,5,12,34
+K+all minus Nonlinear,10,11,29
+TrajectoryEnergyFFT,20,49,19
+K+TrajectoryEnergyFFT,5,9,34
+K+all minus TrajectoryEnergyFFT,8,13,31
+K+all:native,11,17,28
+K+all:grid,10,13,29
+K+all:smooth,11,18,28
+K+all:clock,13,11,26
+Inner-selected,6,11,33

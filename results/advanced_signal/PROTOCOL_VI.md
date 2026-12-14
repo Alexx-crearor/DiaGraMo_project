@@ -18,6 +18,7 @@ Dùng `.venv` và các dependencies local của HiMEX-DG và Kinematic Engineeri
 ```powershell
 .venv\Scripts\python.exe -m pip install --target data/derived/advanced_signal/deps --no-deps -r scripts/advanced_signal/requirements-extra.txt
 powershell -ExecutionPolicy Bypass -File scripts/advanced_signal/run.ps1
+.venv\Scripts\python.exe scripts/advanced_signal/synthesis.py
 ```
 
 Thêm `-Publish` để commit và push từng phần khi hoàn tất. [Early stopping LightGBM](https://lightgbm.readthedocs.io/en/stable/Python-Intro.html) · [XGBoost](https://xgboost.readthedocs.io/en/stable/python/python_api.html) · [Aeon 1.1](https://www.aeon-toolkit.org/en/v1.1.0/api_reference/auto_generated/aeon.classification.convolution_based.MultiRocketHydraClassifier.html)

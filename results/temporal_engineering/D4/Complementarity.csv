@@ -1,0 +1,10 @@
+model,corrected,regressed,both_wrong
+T0,25,60,14
+T2,22,52,17
+Duration-aware,17,40,22
+Scratch,18,68,21
+Masked frozen,16,105,23
+Masked fine-tune,17,75,22
+Contrastive frozen,20,103,19
+Contrastive fine-tune,18,69,21
+SSL inner-selected,18,76,21

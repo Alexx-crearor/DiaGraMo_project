@@ -1,0 +1,7 @@
+{
+  "pretraining_epochs": 4,
+  "downstream_epochs": 8,
+  "inner": 3,
+  "outer": 6,
+  "threshold": 0.5
+}

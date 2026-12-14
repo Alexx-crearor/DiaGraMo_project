@@ -1,0 +1,28 @@
+model,reference_model,corrected,regressed,both_wrong
+T0,T0,0,0,74
+T0,T2,24,29,45
+T0,Duration-aware,32,44,30
+T2,T0,29,24,45
+T2,T2,0,0,69
+T2,Duration-aware,44,51,18
+Duration-aware,T0,44,32,30
+Duration-aware,T2,51,44,18
+Duration-aware,Duration-aware,0,0,62
+Scratch,T0,34,49,40
+Scratch,T2,34,54,35
+Scratch,Duration-aware,22,49,40
+Masked frozen,T0,28,82,46
+Masked frozen,T2,28,87,41
+Masked frozen,Duration-aware,23,89,39
+Masked fine-tune,T0,32,55,42
+Masked fine-tune,T2,31,59,38
+Masked fine-tune,Duration-aware,25,60,37
+Contrastive frozen,T0,30,78,44
+Contrastive frozen,T2,32,85,37
+Contrastive frozen,Duration-aware,22,82,40
+Contrastive fine-tune,T0,42,58,32
+Contrastive fine-tune,T2,40,61,29
+Contrastive fine-tune,Duration-aware,25,53,37
+SSL inner-selected,T0,36,59,38
+SSL inner-selected,T2,34,62,35
+SSL inner-selected,Duration-aware,27,62,35

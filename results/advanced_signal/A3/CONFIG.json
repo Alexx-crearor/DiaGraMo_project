@@ -1,0 +1,21 @@
+{
+  "folds": 6,
+  "inner_folds": 3,
+  "threshold": 0.5,
+  "representations": [
+    "Fractional",
+    "WaveletPacket",
+    "Modulation",
+    "SpectralEntropy",
+    "Nonlinear",
+    "TrajectoryEnergyFFT"
+  ],
+  "modes": [
+    "native",
+    "grid",
+    "smooth",
+    "clock"
+  ],
+  "aeon": "1.1.0",
+  "signature": "d8313912dd2eea093550c3492d4d3c02ae671a0cc9ac7b90b8d80923c6ce8eea"
+}

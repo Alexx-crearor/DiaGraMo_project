@@ -1,0 +1,10 @@
+model,corrected,regressed,both_wrong
+Historical,0,0,39
+K-linear,17,33,22
+MultiRocket,16,62,23
+HYDRA,20,76,19
+K+MultiRocket,17,32,22
+K+HYDRA,17,32,22
+K+MultiRocket+HYDRA,18,40,21
+Fixed50 K+MultiRocket,8,21,31
+Fixed50 K+HYDRA,6,9,33

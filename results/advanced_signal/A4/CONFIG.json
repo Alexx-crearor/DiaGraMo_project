@@ -1,0 +1,6 @@
+{
+  "replicates": 39,
+  "seed": 42003,
+  "scope": "fixed full grid signal model",
+  "threshold": 0.5
+}

@@ -1,0 +1,9 @@
+model,corrected,regressed,both_wrong
+Historical,0,0,39
+K+all:grid,10,13,29
+K+all minus Fractional,11,11,28
+K+all minus WaveletPacket,11,18,28
+K+all minus Modulation,13,14,26
+K+all minus SpectralEntropy,11,14,28
+K+all minus Nonlinear,10,11,29
+K+all minus TrajectoryEnergyFFT,8,13,31

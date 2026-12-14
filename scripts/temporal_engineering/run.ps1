@@ -1,4 +1,4 @@
-﻿param([ValidateSet('GPU','CPU')][string]$Queue,[switch]$Publish)
+param([ValidateSet('GPU','CPU','Scaling')][string]$Queue,[switch]$Publish,[int]$AfterPid)
 $ErrorActionPreference='Stop'
 Set-Location (Join-Path $PSScriptRoot '../..')
 $branch='study/temporal-engineering-optimization'
@@ -14,6 +14,7 @@ function Save-Phase($name,[string[]]$files) {
     $out="results/temporal_engineering/$name"
     if (-not (Test-Path "$out/RUN_STATUS.json")) { throw "Missing completion marker for $name" }
     if (!$Publish) { return }
+    if (git ls-tree HEAD -- "$out/RUN_STATUS.json") { return }
     $lock=Join-Path $local 'publish.lock'
     $guard=$null
     $deadline=[DateTime]::UtcNow.AddMinutes(2)
@@ -37,7 +38,18 @@ function Save-Phase($name,[string[]]$files) {
         $guard.Dispose()
     }
 }
-if ($Queue -eq 'CPU') {
+if ($Queue -eq 'Scaling') {
+    if ($AfterPid) {
+        while (Get-Process -Id $AfterPid -ErrorAction SilentlyContinue) { Start-Sleep -Seconds 10 }
+    }
+    if (!(Test-Path 'results/temporal_engineering/D2/RUN_STATUS.json')) { throw 'D2 must finish before scaling' }
+    if (!(Test-Path 'results/temporal_engineering/D4/RUN_STATUS.json')) { throw 'D4 must finish before scaling' }
+    $scaling=@('scale_study.py','scaling_model.py','scaling_data.py','scaling_train.py','scaling_probes.py','run.ps1')
+    if (!(Test-Path 'results/temporal_engineering/D5_Pilot/RUN_STATUS.json')) { Run scale_study @('--pilot') }
+    Save-Phase D5_Pilot $scaling
+    if (!(Test-Path 'results/temporal_engineering/D5/RUN_STATUS.json')) { Run scale_study }
+    Save-Phase D5 $scaling
+} elseif ($Queue -eq 'CPU') {
     if (!(Test-Path 'results/temporal_engineering/D3_Convolution/RUN_STATUS.json')) {
         Run convolution @('cache')
         if (!(Test-Path "$local/convolution_pilot.json")) { Run convolution @('pilot') }
@@ -52,8 +64,11 @@ if ($Queue -eq 'CPU') {
         Run diagnostics
     }
     Save-Phase D1 @('run.ps1','panels.py','replay.py','model.py','train.py','diagnostics.py')
-    if (!(Test-Path 'results/temporal_engineering/D2/RUN_STATUS.json')) { Run tuning }
-    Save-Phase D2 @('tuning.py')
+    if (!(Test-Path 'results/temporal_engineering/D2/RUN_STATUS.json')) {
+        if (!(Test-Path "$local/micro_batch.json")) { Run throughput }
+        Run tuning
+    }
+    Save-Phase D2 @('tuning.py','train.py','model.py','throughput.py','study.py','run.ps1')
     if (!(Test-Path 'results/temporal_engineering/D3_Representation/RUN_STATUS.json')) { Run representation }
     Save-Phase D3_Representation @('representation.py')
     if (!(Test-Path 'results/temporal_engineering/D4/RUN_STATUS.json')) { Run self_supervised }

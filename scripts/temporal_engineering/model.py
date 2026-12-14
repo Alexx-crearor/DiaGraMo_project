@@ -21,6 +21,7 @@ class Recipe:
     warmup: int = 2
     clip: float = 1.
     window: int = 128
+    window_count: int = 6
     tokens: int = 4
     stride: int = 4
     pool: str = 'learned'
@@ -113,14 +114,15 @@ class Batches:
         self.recipe,self.device=recipe,device
         self.mean,self.scale=(torch.as_tensor(a,device=device) for a in normalizer(stats,train))
         self.width=recipe.window
-        self.windows=np.arange(0,12,2)
+        self.windows=np.arange(0,12,12//recipe.window_count)
 
     def __call__(self, at, training=False):
         width,device=self.width,self.device
-        x=torch.as_tensor(self.raw[at][:,:,self.windows,:width],device=device,dtype=torch.float32)
-        length=torch.as_tensor(self.length[at][:,:,self.windows],device=device)
+        index=(at[:,None,None],np.arange(14)[None,:,None],self.windows[None,None,:])
+        x=torch.as_tensor(self.raw[:,:,:,:width][index],device=device,dtype=torch.float32)
+        length=torch.as_tensor(self.length[index],device=device)
         valid=torch.arange(width,device=device)<length[:,:,:,None]
-        timing=torch.as_tensor(self.timing[at][:,:,self.windows],device=device).log1p()/4
+        timing=torch.as_tensor(self.timing[index],device=device).log1p()/4
         if self.recipe.augmentation and training:
             x=physical_view(x,.06)
         x=((x-self.mean)/self.scale).clamp(-10.,10.)

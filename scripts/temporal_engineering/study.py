@@ -73,7 +73,8 @@ def publish(phase, models, extra, narrative, use_historical=True):
     out = OUT / phase
     curve = result.get('Learning_curves')
     if curve is not None:
-        view = curve.loc[curve.kind.eq('diagnostics')] if 'kind' in curve else curve
+        phase_view = dict(D1='diagnostics', D2='tuning', D3_Representation='finalists', D4='ssl_inner', D5='coverage')
+        view = curve.loc[curve.kind.eq(phase_view[phase])] if phase in phase_view else curve
         if not view.empty:
             fig, axes = plt.subplots(1, 2, figsize=(10, 4), layout='constrained')
             for name, rows in view.groupby('model'):
@@ -88,6 +89,19 @@ def publish(phase, models, extra, narrative, use_historical=True):
                 ax.legend(fontsize=7)
             fig.savefig(out / 'learning_curves.png', dpi=160)
             plt.close(fig)
+    pretraining = result.get('Pretraining_curves')
+    if pretraining is not None:
+        fig, axes = plt.subplots(1, 2, figsize=(9, 3.6), layout='constrained')
+        for ax, (objective, rows) in zip(axes, pretraining.groupby('objective')):
+            average = rows.groupby('epoch').mean(numeric_only=True)
+            ax.plot(average.index, average.loss, marker='o', label='Train SSL objective')
+            baseline = average.normalized_zero_baseline
+            if baseline.notna().any():
+                ax.plot(average.index, baseline, linestyle='--', label='Zero reconstruction')
+            ax.set(title=objective, xlabel='Epoch', ylabel='Train loss')
+            ax.legend()
+        fig.savefig(out / 'pretraining_curves.png', dpi=160)
+        plt.close(fig)
     rows = ['| Mô hình | Macro-F1 | ROC-AUC |', '| --- | ---: | ---: |']
     rows.extend(f'| {r.model} | {r.f1_macro:.2%} | {r.auc:.2%} |' for r in result['OOF'].itertuples())
     (out / 'REPORT_VI.md').write_text(

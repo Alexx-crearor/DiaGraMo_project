@@ -1,0 +1,32 @@
+{
+  "budget": 8,
+  "epochs": 12,
+  "folds": 6,
+  "inner": 3,
+  "pruning": "successive halving",
+  "pilot_seconds": 2.7000457999965874,
+  "pruner_min_resource": 3,
+  "pruner_reduction_factor": 2,
+  "throughput": {
+    "selected": 8,
+    "measurements": [
+      {
+        "micro_batch": 2,
+        "median_seconds": 1.8707375499943737,
+        "peak_mib": 71.12890625
+      },
+      {
+        "micro_batch": 4,
+        "median_seconds": 1.2271608000155538,
+        "peak_mib": 78.82275390625
+      },
+      {
+        "micro_batch": 8,
+        "median_seconds": 0.6371157499961555,
+        "peak_mib": 92.61279296875
+      }
+    ],
+    "device": "Quadro T1000"
+  },
+  "estimate_neural_epochs_upper_bound": 1872
+}

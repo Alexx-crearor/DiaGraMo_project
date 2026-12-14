@@ -1,0 +1,16 @@
+model,reference_model,corrected,regressed,both_wrong
+T0,T0,0,0,74
+T0,T2,24,29,45
+T0,Duration-aware,32,44,30
+T2,T0,29,24,45
+T2,T2,0,0,69
+T2,Duration-aware,44,51,18
+Duration-aware,T0,44,32,30
+Duration-aware,T2,51,44,18
+Duration-aware,Duration-aware,0,0,62
+Temporal tuned,T0,40,46,34
+Temporal tuned,T2,37,48,32
+Temporal tuned,Duration-aware,28,46,34
+Compact reference,T0,32,55,42
+Compact reference,T2,32,60,37
+Compact reference,Duration-aware,25,60,37

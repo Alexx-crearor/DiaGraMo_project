@@ -11,3 +11,5 @@ Giữ các đối chứng lịch sử trên đúng 258 người và phát lại 
 Cohort 258 người và sáu fold lịch sử. Ngưỡng 0,5. CI bootstrap ghép cặp theo fold × nhãn với 5.000 mẫu, điều kiện trên dự đoán đã fit. Audit nguồn chỉ có phạm vi ở các nguồn có hai nhãn.
 
 [Excel](D1.xlsx) · [CI theo Temporal](vs_Temporal.csv) · [Source audit](Source_audit.csv) · [Error complementarity](Temporal_errors.csv) · [OOF](oof.png)
+
+Kiểm tra thêm trên một recording participant trong mỗi outer fold của cả ba đối chứng. Thay giá trị chỉ ở padding không làm đổi xác suất hay vector cuối. Bảng shape ghi point, CNN, window, stroke, task và participant. Với Stroke Transformer có thêm shape attention theo stroke. [Padding lịch sử](Historical_mask_audit.csv) · [Tensor lịch sử](Historical_shapes.csv)

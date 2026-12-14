@@ -11,6 +11,7 @@ Giữ cùng 258 người, sáu outer folds và ba inner folds stratified trong m
 | D2 | TPE với successive halving trên inner split cố định đầu tiên. Chọn ứng viên còn lại theo ba inner fold, refit với median epoch |
 | D3 | Screen một yếu tố trên một split, so ba finalist trên đủ ba split. Đo mất thông tin bằng ridge probes. MultiRocket/HYDRA dùng cửa sổ 320 ms |
 | D4 | Masked Signal Modeling, Contrastive Learning và supervised, frozen convolution, fine-tuning trên đúng phần Train |
+| D5 | Audit tensor, số token và decoding vật lý. So sánh stride, token/window và token/stroke, context, chiều ẩn, heads, giữ 14 task và cross-task attention. Đối chứng đủ mọi cửa sổ T2 |
 
 Cấu hình lịch sử T0/T2 đã dùng toàn recording, giữ nguyên để đối chiếu. Cấu hình gọn lấy cửa sổ theo task trên T2 cache. Cửa sổ 128 mẫu tương ứng khoảng 640 ms của T2 khi đủ mẫu. T2 giữ endpoint từng segment, nên các khoảng cuối có thể khác đúng 5 ms. Báo coverage và không gộp qua biên segment. Benchmark CPU nội suy trực tiếp timestamp gốc lên lưới 5 ms, giữ độ dài vật lý cho từng cửa sổ. Cửa sổ không ghép giữa các task.
 
@@ -24,6 +25,8 @@ Môi trường hiện có là Python 3.10, PyTorch 2.7.1 CUDA 12.8, aeon 1.1.0 t
 .venv/Scripts/python.exe scripts/temporal_engineering/grid_clock.py
 powershell -ExecutionPolicy Bypass -File scripts/temporal_engineering/run.ps1 -Queue GPU
 powershell -ExecutionPolicy Bypass -File scripts/temporal_engineering/run.ps1 -Queue CPU
+powershell -ExecutionPolicy Bypass -File scripts/temporal_engineering/run.ps1 -Queue Scaling
+.venv/Scripts/python.exe scripts/temporal_engineering/synthesis.py
 ```
 
-Lệnh tự dùng lại cache tương thích và checkpoint epoch. Thêm `-Publish` để push khi phase hoàn tất. [Optuna 4.5](https://optuna.readthedocs.io/en/v4.5.0/reference/generated/optuna.pruners.SuccessiveHalvingPruner.html) · [MultiRocket](https://link.springer.com/article/10.1007/s10618-022-00844-1) · [HYDRA](https://link.springer.com/article/10.1007/s10618-023-00939-3)
+Lệnh tự dùng lại cache tương thích và checkpoint epoch. Queue Scaling chạy pilot trước khi fit. D5 giữ khóa GPU chung với queue GPU, nên chạy sau D4. D2 lưu kết quả pilot và micro-batch được chọn trong `CONFIG.json`; dùng giá trị đó để lặp lại đúng cách chia micro-batch. Thêm `-Publish` để push khi phase hoàn tất. [Optuna 4.5](https://optuna.readthedocs.io/en/v4.5.0/reference/generated/optuna.pruners.SuccessiveHalvingPruner.html) · [MultiRocket](https://link.springer.com/article/10.1007/s10618-022-00844-1) · [HYDRA](https://link.springer.com/article/10.1007/s10618-023-00939-3)

@@ -1,0 +1,121 @@
+model,fold,layer,shape,active
+T0,0,Points,"(2432, 21, 128)",231424
+T0,0,CNN,"(2432, 32, 36)",67450
+T0,0,Window tokens,"(2432, 4, 32)",7922
+T0,0,Stroke,"(1058, 32)",1058
+T0,0,Task,"(1, 14, 32)",14
+T0,0,Participant,"(1, 32)",32
+T0,0,Stroke attention,"(44, 2, 32, 32)",67712
+T0,1,Points,"(2002, 21, 128)",182968
+T0,1,CNN,"(2002, 32, 36)",53627
+T0,1,Window tokens,"(2002, 4, 32)",6428
+T0,1,Stroke,"(1028, 32)",1028
+T0,1,Task,"(1, 14, 32)",14
+T0,1,Participant,"(1, 32)",32
+T0,1,Stroke attention,"(43, 2, 32, 32)",65792
+T0,2,Points,"(1667, 21, 128)",164759
+T0,2,CNN,"(1667, 32, 36)",47776
+T0,2,Window tokens,"(1667, 4, 32)",5581
+T0,2,Stroke,"(651, 32)",651
+T0,2,Task,"(1, 14, 32)",14
+T0,2,Participant,"(1, 32)",32
+T0,2,Stroke attention,"(32, 2, 32, 32)",41664
+T0,3,Points,"(2827, 21, 128)",307853
+T0,3,CNN,"(2827, 32, 36)",88161
+T0,3,Window tokens,"(2827, 4, 32)",10125
+T0,3,Stroke,"(786, 32)",786
+T0,3,Task,"(1, 14, 32)",14
+T0,3,Participant,"(1, 32)",32
+T0,3,Stroke attention,"(35, 2, 32, 32)",50304
+T0,4,Points,"(2461, 21, 128)",211894
+T0,4,CNN,"(2461, 32, 36)",62623
+T0,4,Window tokens,"(2461, 4, 32)",7567
+T0,4,Stroke,"(1406, 32)",1406
+T0,4,Task,"(1, 14, 32)",14
+T0,4,Participant,"(1, 32)",32
+T0,4,Stroke attention,"(55, 2, 32, 32)",89984
+T0,5,Points,"(3101, 21, 128)",323220
+T0,5,CNN,"(3101, 32, 36)",93071
+T0,5,Window tokens,"(3101, 4, 32)",10807
+T0,5,Stroke,"(1090, 32)",1090
+T0,5,Task,"(1, 14, 32)",14
+T0,5,Participant,"(1, 32)",32
+T0,5,Stroke attention,"(46, 2, 32, 32)",69760
+T2,0,Points,"(2667, 21, 128)",241880
+T2,0,CNN,"(2667, 32, 36)",70984
+T2,0,Window tokens,"(2667, 4, 32)",8359
+T2,0,Stroke,"(1246, 32)",1246
+T2,0,Task,"(1, 14, 32)",14
+T2,0,Participant,"(1, 32)",32
+T2,0,Stroke attention,"(49, 2, 32, 32)",79744
+T2,1,Points,"(2138, 21, 128)",190548
+T2,1,CNN,"(2138, 32, 36)",56040
+T2,1,Window tokens,"(2138, 4, 32)",6711
+T2,1,Stroke,"(1116, 32)",1116
+T2,1,Task,"(1, 14, 32)",14
+T2,1,Participant,"(1, 32)",32
+T2,1,Stroke attention,"(46, 2, 32, 32)",71424
+T2,2,Points,"(1835, 21, 128)",172612
+T2,2,CNN,"(1835, 32, 36)",50385
+T2,2,Window tokens,"(1835, 4, 32)",5908
+T2,2,Stroke,"(786, 32)",786
+T2,2,Task,"(1, 14, 32)",14
+T2,2,Participant,"(1, 32)",32
+T2,2,Stroke attention,"(36, 2, 32, 32)",50304
+T2,3,Points,"(3089, 21, 128)",323528
+T2,3,CNN,"(3089, 32, 36)",93106
+T2,3,Window tokens,"(3089, 4, 32)",10723
+T2,3,Stroke,"(951, 32)",951
+T2,3,Task,"(1, 14, 32)",14
+T2,3,Participant,"(1, 32)",32
+T2,3,Stroke attention,"(41, 2, 32, 32)",60864
+T2,4,Points,"(2696, 21, 128)",219866
+T2,4,CNN,"(2696, 32, 36)",65543
+T2,4,Window tokens,"(2696, 4, 32)",7980
+T2,4,Stroke,"(1633, 32)",1633
+T2,4,Task,"(1, 14, 32)",14
+T2,4,Participant,"(1, 32)",32
+T2,4,Stroke attention,"(62, 2, 32, 32)",104512
+T2,5,Points,"(3322, 21, 128)",333605
+T2,5,CNN,"(3322, 32, 36)",96536
+T2,5,Window tokens,"(3322, 4, 32)",11272
+T2,5,Stroke,"(1307, 32)",1307
+T2,5,Task,"(1, 14, 32)",14
+T2,5,Participant,"(1, 32)",32
+T2,5,Stroke attention,"(52, 2, 32, 32)",83648
+Duration-aware,0,Points,"(2432, 21, 128)",231424
+Duration-aware,0,CNN,"(2432, 32, 17)",31282
+Duration-aware,0,Window tokens,"(2432, 1, 32)",2432
+Duration-aware,0,Stroke,"(1058, 32)",1058
+Duration-aware,0,Task,"(1, 14, 32)",14
+Duration-aware,0,Participant,"(1, 32)",32
+Duration-aware,1,Points,"(2002, 21, 128)",182968
+Duration-aware,1,CNN,"(2002, 32, 17)",24808
+Duration-aware,1,Window tokens,"(2002, 1, 32)",2002
+Duration-aware,1,Stroke,"(1028, 32)",1028
+Duration-aware,1,Task,"(1, 14, 32)",14
+Duration-aware,1,Participant,"(1, 32)",32
+Duration-aware,2,Points,"(1667, 21, 128)",164759
+Duration-aware,2,CNN,"(1667, 32, 17)",22232
+Duration-aware,2,Window tokens,"(1667, 1, 32)",1667
+Duration-aware,2,Stroke,"(651, 32)",651
+Duration-aware,2,Task,"(1, 14, 32)",14
+Duration-aware,2,Participant,"(1, 32)",32
+Duration-aware,3,Points,"(2827, 21, 128)",307853
+Duration-aware,3,CNN,"(2827, 32, 17)",41267
+Duration-aware,3,Window tokens,"(2827, 1, 32)",2827
+Duration-aware,3,Stroke,"(786, 32)",786
+Duration-aware,3,Task,"(1, 14, 32)",14
+Duration-aware,3,Participant,"(1, 32)",32
+Duration-aware,4,Points,"(2461, 21, 128)",211894
+Duration-aware,4,CNN,"(2461, 32, 17)",28855
+Duration-aware,4,Window tokens,"(2461, 1, 32)",2461
+Duration-aware,4,Stroke,"(1406, 32)",1406
+Duration-aware,4,Task,"(1, 14, 32)",14
+Duration-aware,4,Participant,"(1, 32)",32
+Duration-aware,5,Points,"(3101, 21, 128)",323220
+Duration-aware,5,CNN,"(3101, 32, 17)",43431
+Duration-aware,5,Window tokens,"(3101, 1, 32)",3101
+Duration-aware,5,Stroke,"(1090, 32)",1090
+Duration-aware,5,Task,"(1, 14, 32)",14
+Duration-aware,5,Participant,"(1, 32)",32

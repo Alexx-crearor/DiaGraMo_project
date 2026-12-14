@@ -52,7 +52,8 @@ try {
             throw 'A1 stopped; inspect tune stderr and rerun to resume.'
         }
         if ($signalProcess -and $signalProcess.HasExited) {
-            if ($signalProcess.ExitCode -ne 0) { throw "$signalPhase stopped; inspect its stderr." }
+            $signalProcess.WaitForExit()
+            if (-not (Complete $signalPhase)) { throw "$signalPhase stopped; inspect its stderr (exit $($signalProcess.ExitCode))." }
             $signalProcess=$null
         }
         if (!$signalProcess -and ($CachePid -eq 0 -or -not (Get-Process -Id $CachePid -ErrorAction SilentlyContinue))) {

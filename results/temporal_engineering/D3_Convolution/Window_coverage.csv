@@ -1,0 +1,15 @@
+task,eligible_windows,sampled,participants_with_window
+RCFT-recognition,99769,1032,258
+RCFT-recall,57699,1032,258
+dictation,316548,1032,258
+big-spiral-fast,6543,1031,258
+small-spiral-fast,5842,1031,258
+saw-fast,3964,1029,258
+upper-loops-fast,4862,1031,258
+lower-loops-fast,8448,1032,258
+rainbow-fast,5602,1032,258
+combined-loops-fast,13222,1032,258
+small-spiral-precise,13187,1032,258
+lower-loops-precise,11742,1032,258
+combined-loops-precise,15998,1032,258
+copy,216104,1032,258

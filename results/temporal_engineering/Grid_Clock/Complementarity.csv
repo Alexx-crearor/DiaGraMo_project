@@ -1,0 +1,5 @@
+model,corrected,regressed,both_wrong
+grid fit / grid input,10,13,29
+grid fit / clock input,10,13,29
+clock fit / grid input,13,11,26
+clock fit / clock input,13,11,26

@@ -1,0 +1,25 @@
+fold,model,changed_leaf_fraction
+0,grid fit / grid input,0.0
+0,grid fit / clock input,0.00023255813953488373
+0,clock fit / grid input,0.0003488372093023256
+0,clock fit / clock input,0.0
+1,grid fit / grid input,0.0
+1,grid fit / clock input,0.00023255813953488373
+1,clock fit / grid input,0.0016279069767441861
+1,clock fit / clock input,0.0
+2,grid fit / grid input,0.0
+2,grid fit / clock input,0.0012790697674418604
+2,clock fit / grid input,0.0016279069767441861
+2,clock fit / clock input,0.0
+3,grid fit / grid input,0.0
+3,grid fit / clock input,0.0003488372093023256
+3,clock fit / grid input,0.0005813953488372093
+3,clock fit / clock input,0.0
+4,grid fit / grid input,0.0
+4,grid fit / clock input,0.0009302325581395349
+4,clock fit / grid input,0.0011627906976744186
+4,clock fit / clock input,0.0
+5,grid fit / grid input,0.0
+5,grid fit / clock input,0.0013953488372093023
+5,clock fit / grid input,0.0009302325581395349
+5,clock fit / clock input,0.0

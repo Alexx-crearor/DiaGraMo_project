@@ -1,0 +1,13 @@
+model,reference_model,corrected,regressed,both_wrong
+grid fit / grid input,T0,55,23,19
+grid fit / grid input,T2,50,23,19
+grid fit / grid input,Duration-aware,37,17,25
+grid fit / clock input,T0,55,23,19
+grid fit / clock input,T2,50,23,19
+grid fit / clock input,Duration-aware,37,17,25
+clock fit / grid input,T0,56,19,18
+clock fit / grid input,T2,51,19,18
+clock fit / grid input,Duration-aware,42,17,20
+clock fit / clock input,T0,56,19,18
+clock fit / clock input,T2,51,19,18
+clock fit / clock input,Duration-aware,42,17,20

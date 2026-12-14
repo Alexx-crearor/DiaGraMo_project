@@ -9,7 +9,7 @@ LOCAL=ROOT/'data/derived/advanced_signal'
 sys.path.insert(0,str(ROOT/'scripts/kinematic_engineering'))
 sys.path.append(str(LOCAL/'deps'))
 import support
-from support import cohort, csv, estimator, evaluate, fit, groups, np, pd, scores, sha, signature, write
+from support import cohort, csv, estimator, evaluate, fit, groups, np, paired, pd, scores, sha, signature, write
 
 
 def checkpoint(phase,key,inputs,calculate):

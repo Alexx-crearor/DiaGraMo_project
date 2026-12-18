@@ -1,0 +1,106 @@
+model,stage,target,train_items,validation_items,dim,r2,mae_log_physical
+Pooled32,Raw window channel means,path_length,2458,1859,21,0.811271071434021,0.3281015455722809
+Pooled32,Raw window channel means,duration,2458,1859,21,0.20025932788848877,0.09211955219507217
+Pooled32,Raw window channel means,speed_rms,2458,1859,21,0.9668207168579102,0.20761877298355103
+Pooled32,Raw window channel means,acceleration_rms,2458,1859,21,0.9431321620941162,0.3311428129673004
+Pooled32,Raw window channel means,contact_pressure_mean,2458,1859,21,0.9990956783294678,0.06478588283061981
+Pooled32,CNN mean,path_length,2458,1859,32,0.8118429183959961,0.3737999200820923
+Pooled32,CNN mean,duration,2458,1859,32,0.47915560007095337,0.06561420112848282
+Pooled32,CNN mean,speed_rms,2458,1859,32,0.877839207649231,0.4295169413089752
+Pooled32,CNN mean,acceleration_rms,2458,1859,32,0.8331403136253357,0.7664929628372192
+Pooled32,CNN mean,contact_pressure_mean,2458,1859,32,0.8603302240371704,0.7082157135009766
+Pooled32,Retained window tokens,path_length,2458,1859,128,0.8314914703369141,0.3480890095233917
+Pooled32,Retained window tokens,duration,2458,1859,128,0.46062660217285156,0.06729932874441147
+Pooled32,Retained window tokens,speed_rms,2458,1859,128,0.9394024014472961,0.3158329427242279
+Pooled32,Retained window tokens,acceleration_rms,2458,1859,128,0.939093828201294,0.4917880594730377
+Pooled32,Retained window tokens,contact_pressure_mean,2458,1859,128,0.9679045081138611,0.3875423073768616
+Pooled32,Retained stroke tokens,path_length,1288,1063,32,0.762272298336029,0.5908153653144836
+Pooled32,Retained stroke tokens,duration,1288,1063,32,0.6449737548828125,0.20509256422519684
+Pooled32,Retained stroke tokens,speed_rms,1288,1063,32,0.953391969203949,0.2972533106803894
+Pooled32,Retained stroke tokens,acceleration_rms,1288,1063,32,0.9535713791847229,0.487583726644516
+Pooled32,Retained stroke tokens,contact_pressure_mean,1288,1063,32,0.9752237796783447,0.40128567814826965
+Pooled32,Contextual stroke tokens,path_length,1288,1063,32,0.7637316584587097,0.592949390411377
+Pooled32,Contextual stroke tokens,duration,1288,1063,32,0.6663203239440918,0.20173054933547974
+Pooled32,Contextual stroke tokens,speed_rms,1288,1063,32,0.9465035200119019,0.3221537172794342
+Pooled32,Contextual stroke tokens,acceleration_rms,1288,1063,32,0.9483296871185303,0.5171785354614258
+Pooled32,Contextual stroke tokens,contact_pressure_mean,1288,1063,32,0.967485785484314,0.483614444732666
+Pooled32,Task embeddings,path_length,448,336,32,0.7417739033699036,0.30646541714668274
+Pooled32,Task embeddings,duration,448,336,32,0.2745146155357361,0.13458392024040222
+Pooled32,Task embeddings,speed_rms,448,336,32,0.7400283813476562,0.3154737055301666
+Pooled32,Task embeddings,acceleration_rms,448,336,32,0.6954451203346252,0.2876076102256775
+Pooled32,Task embeddings,contact_pressure_mean,448,336,32,0.3087693452835083,0.23164372146129608
+Pooled32,Participant readout,path_length,32,24,32,0.6663839817047119,0.12216714769601822
+Pooled32,Participant readout,duration,32,24,32,0.024955332279205322,0.08215311169624329
+Pooled32,Participant readout,speed_rms,32,24,32,0.5219904184341431,0.16763712465763092
+Pooled32,Participant readout,acceleration_rms,32,24,32,0.45951831340789795,0.1678197979927063
+Pooled32,Participant readout,contact_pressure_mean,32,24,32,0.2997916340827942,0.18249136209487915
+Cross-task + Flat14x32,Raw window channel means,path_length,2458,1859,21,0.811271071434021,0.3281015455722809
+Cross-task + Flat14x32,Raw window channel means,duration,2458,1859,21,0.20025932788848877,0.09211955219507217
+Cross-task + Flat14x32,Raw window channel means,speed_rms,2458,1859,21,0.9668207168579102,0.20761877298355103
+Cross-task + Flat14x32,Raw window channel means,acceleration_rms,2458,1859,21,0.9431321620941162,0.3311428129673004
+Cross-task + Flat14x32,Raw window channel means,contact_pressure_mean,2458,1859,21,0.9990956783294678,0.06478588283061981
+Cross-task + Flat14x32,CNN mean,path_length,2458,1859,32,0.7610064744949341,0.43424344062805176
+Cross-task + Flat14x32,CNN mean,duration,2458,1859,32,0.43943095207214355,0.07424633949995041
+Cross-task + Flat14x32,CNN mean,speed_rms,2458,1859,32,0.86579430103302,0.47278523445129395
+Cross-task + Flat14x32,CNN mean,acceleration_rms,2458,1859,32,0.8311747312545776,0.8033210039138794
+Cross-task + Flat14x32,CNN mean,contact_pressure_mean,2458,1859,32,0.8503528237342834,0.8128190636634827
+Cross-task + Flat14x32,Retained window tokens,path_length,2458,1859,128,0.7827284336090088,0.41028252243995667
+Cross-task + Flat14x32,Retained window tokens,duration,2458,1859,128,0.4340887665748596,0.07239942997694016
+Cross-task + Flat14x32,Retained window tokens,speed_rms,2458,1859,128,0.9226477742195129,0.37312206625938416
+Cross-task + Flat14x32,Retained window tokens,acceleration_rms,2458,1859,128,0.9267073273658752,0.5660011172294617
+Cross-task + Flat14x32,Retained window tokens,contact_pressure_mean,2458,1859,128,0.9600775241851807,0.4522027373313904
+Cross-task + Flat14x32,Retained stroke tokens,path_length,1288,1063,32,0.7371909618377686,0.6290962100028992
+Cross-task + Flat14x32,Retained stroke tokens,duration,1288,1063,32,0.6430984735488892,0.20808733999729156
+Cross-task + Flat14x32,Retained stroke tokens,speed_rms,1288,1063,32,0.9389997720718384,0.35163334012031555
+Cross-task + Flat14x32,Retained stroke tokens,acceleration_rms,1288,1063,32,0.943011999130249,0.5438879132270813
+Cross-task + Flat14x32,Retained stroke tokens,contact_pressure_mean,1288,1063,32,0.9791078567504883,0.3896722197532654
+Cross-task + Flat14x32,Contextual stroke tokens,path_length,1288,1063,32,0.7370864152908325,0.638694703578949
+Cross-task + Flat14x32,Contextual stroke tokens,duration,1288,1063,32,0.6752564311027527,0.19718743860721588
+Cross-task + Flat14x32,Contextual stroke tokens,speed_rms,1288,1063,32,0.9235193729400635,0.39999517798423767
+Cross-task + Flat14x32,Contextual stroke tokens,acceleration_rms,1288,1063,32,0.9280989170074463,0.6284506916999817
+Cross-task + Flat14x32,Contextual stroke tokens,contact_pressure_mean,1288,1063,32,0.9684049487113953,0.4994816780090332
+Cross-task + Flat14x32,Task embeddings,path_length,448,336,32,0.7379963397979736,0.31564173102378845
+Cross-task + Flat14x32,Task embeddings,duration,448,336,32,0.10910594463348389,0.1550525426864624
+Cross-task + Flat14x32,Task embeddings,speed_rms,448,336,32,0.7304996252059937,0.3217218518257141
+Cross-task + Flat14x32,Task embeddings,acceleration_rms,448,336,32,0.6591461300849915,0.2983252704143524
+Cross-task + Flat14x32,Task embeddings,contact_pressure_mean,448,336,32,0.35595476627349854,0.22975696623325348
+Cross-task + Flat14x32,Participant readout,path_length,32,24,448,0.4266430139541626,0.1862589567899704
+Cross-task + Flat14x32,Participant readout,duration,32,24,448,-0.08177447319030762,0.09733298420906067
+Cross-task + Flat14x32,Participant readout,speed_rms,32,24,448,0.3566318154335022,0.23653404414653778
+Cross-task + Flat14x32,Participant readout,acceleration_rms,32,24,448,0.3529796004295349,0.2190365344285965
+Cross-task + Flat14x32,Participant readout,contact_pressure_mean,32,24,448,-0.16988658905029297,0.2550770938396454
+All windows matched,Raw window channel means,path_length,74921,58790,21,0.5465707778930664,0.5034350752830505
+All windows matched,Raw window channel means,duration,74921,58790,21,0.09976905584335327,0.23989109694957733
+All windows matched,Raw window channel means,speed_rms,74921,58790,21,0.97510826587677,0.15755566954612732
+All windows matched,Raw window channel means,acceleration_rms,74921,58790,21,0.9662389159202576,0.31021255254745483
+All windows matched,Raw window channel means,contact_pressure_mean,74921,58790,21,0.9996155500411987,0.03362419828772545
+All windows matched,CNN mean,path_length,74921,58790,32,0.6569787263870239,0.4472053050994873
+All windows matched,CNN mean,duration,74921,58790,32,0.24786823987960815,0.1899803727865219
+All windows matched,CNN mean,speed_rms,74921,58790,32,0.8106107711791992,0.5597438216209412
+All windows matched,CNN mean,acceleration_rms,74921,58790,32,0.7688915729522705,1.2253024578094482
+All windows matched,CNN mean,contact_pressure_mean,74921,58790,32,0.821244478225708,1.2669239044189453
+All windows matched,Retained window tokens,path_length,74921,58790,128,0.6915862560272217,0.42447078227996826
+All windows matched,Retained window tokens,duration,74921,58790,128,0.24455589056015015,0.19061623513698578
+All windows matched,Retained window tokens,speed_rms,74921,58790,128,0.9467013478279114,0.265148401260376
+All windows matched,Retained window tokens,acceleration_rms,74921,58790,128,0.9460968971252441,0.511669397354126
+All windows matched,Retained window tokens,contact_pressure_mean,74921,58790,128,0.9762350916862488,0.4216564893722534
+All windows matched,Retained stroke tokens,path_length,36322,28122,32,0.7908169031143188,0.45894157886505127
+All windows matched,Retained stroke tokens,duration,36322,28122,32,0.757632851600647,0.19389915466308594
+All windows matched,Retained stroke tokens,speed_rms,36322,28122,32,0.9635969400405884,0.1947898119688034
+All windows matched,Retained stroke tokens,acceleration_rms,36322,28122,32,0.9517948627471924,0.45730212330818176
+All windows matched,Retained stroke tokens,contact_pressure_mean,36322,28122,32,0.9869117736816406,0.2780663073062897
+All windows matched,Contextual stroke tokens,path_length,36322,28122,32,0.7740277647972107,0.479248970746994
+All windows matched,Contextual stroke tokens,duration,36322,28122,32,0.7319635152816772,0.21286258101463318
+All windows matched,Contextual stroke tokens,speed_rms,36322,28122,32,0.9561076164245605,0.23455029726028442
+All windows matched,Contextual stroke tokens,acceleration_rms,36322,28122,32,0.9420232176780701,0.546085000038147
+All windows matched,Contextual stroke tokens,contact_pressure_mean,36322,28122,32,0.9763104319572449,0.424803227186203
+All windows matched,Task embeddings,path_length,448,336,32,0.8717222213745117,0.28928959369659424
+All windows matched,Task embeddings,duration,448,336,32,0.956927478313446,0.22750499844551086
+All windows matched,Task embeddings,speed_rms,448,336,32,0.8355143070220947,0.21699368953704834
+All windows matched,Task embeddings,acceleration_rms,448,336,32,0.8018319606781006,0.20312291383743286
+All windows matched,Task embeddings,contact_pressure_mean,448,336,32,0.3905258774757385,0.20127148926258087
+All windows matched,Participant readout,path_length,32,24,32,0.027560174465179443,0.17731864750385284
+All windows matched,Participant readout,duration,32,24,32,-0.11763668060302734,0.2141684740781784
+All windows matched,Participant readout,speed_rms,32,24,32,0.6460859775543213,0.11556699872016907
+All windows matched,Participant readout,acceleration_rms,32,24,32,0.456770122051239,0.13780640065670013
+All windows matched,Participant readout,contact_pressure_mean,32,24,32,0.21431905031204224,0.14427252113819122

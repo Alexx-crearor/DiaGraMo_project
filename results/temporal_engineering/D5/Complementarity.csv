@@ -1,0 +1,11 @@
+model,corrected,regressed,both_wrong
+T0,25,60,14
+T2,22,52,17
+Duration-aware,17,40,22
+Pooled32,13,96,26
+Scaling inner-selected,15,81,24
+Panel6 matched (8 epochs),18,97,21
+Panel6 matched,19,92,20
+Panel12 matched,18,101,21
+All windows matched (8 epochs),16,95,23
+All windows matched,19,97,20

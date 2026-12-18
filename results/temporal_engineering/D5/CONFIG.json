@@ -1,0 +1,178 @@
+{
+  "screen_epochs": 4,
+  "finalist_epochs": 8,
+  "coverage_epochs": 4,
+  "coverage_extended_epochs": 8,
+  "configs": {
+    "Pooled32": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "CNN stride 2": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 2,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Window tokens 8": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 8,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Window tokens 16": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 16,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Stroke tokens 4": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 4,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Stroke tokens 8": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 8,
+      "stroke_tokens": 8,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Context 12 strokes": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 12,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Hidden 64 heads 2": {
+      "dim": 64,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Hidden 128 heads 2": {
+      "dim": 128,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Hidden 32 heads 4": {
+      "dim": 32,
+      "heads": 4,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Hidden 64 heads 4": {
+      "dim": 64,
+      "heads": 4,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Hidden 128 heads 8": {
+      "dim": 128,
+      "heads": 8,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "pool",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Flat14x32": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "flat",
+      "coverage": "6",
+      "dropout": 0.1
+    },
+    "Cross-task + Flat14x32": {
+      "dim": 32,
+      "heads": 2,
+      "stride": 4,
+      "window_tokens": 4,
+      "stroke_tokens": 1,
+      "context": 4,
+      "readout": "cross_flat",
+      "coverage": "6",
+      "dropout": 0.1
+    }
+  },
+  "chosen_panel": {
+    "amp": true,
+    "checkpoint": false,
+    "micro": 8,
+    "gemm": false
+  },
+  "chosen_full": {
+    "amp": true,
+    "checkpoint": false,
+    "micro": 1,
+    "gemm": false
+  },
+  "device": "Quadro T1000",
+  "cloud": "No configured GPU cloud",
+  "outer_folds": 6,
+  "inner_folds": 3
+}

@@ -1,0 +1,7 @@
+fold,model
+0,Pooled32
+1,Pooled32
+2,Hidden 64 heads 4
+3,Pooled32
+4,Pooled32
+5,Stroke tokens 4

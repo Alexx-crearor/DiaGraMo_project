@@ -108,14 +108,17 @@ def check():
     name=PHASES['phase1'][0]
     settings=execution(name)
     one=b[:2]
-    first=train_fit(name,0,'qa-direct',tiny,one,2,False,float('inf'),settings)
+    resume_train=a[:10]
+    first=train_fit(name,0,'qa-direct',resume_train,one,2,False,float('inf'),settings)
     try:
-        train_fit(name,0,'qa-resume',tiny,one,2,False,float('inf'),settings,step_limit=1)
-    except Paused:
-        pass
-    resumed=train_fit(name,0,'qa-resume',tiny,one,2,False,float('inf'),settings)
+        train_fit(name,0,'qa-resume',resume_train,one,2,False,float('inf'),settings,step_limit=1)
+    except Paused as pause:
+        assert 'epoch 1 offset 8' in str(pause)
+    else:
+        raise AssertionError('Expected a pause inside epoch one')
+    resumed=train_fit(name,0,'qa-resume',resume_train,one,2,False,float('inf'),settings)
     np.testing.assert_array_equal(first['p'],resumed['p'])
-    checks.append(dict(model=name,check='exact interrupted/resumed output',passed=True))
+    checks.append(dict(model=name,check='exact interrupted/resumed output inside epoch 1 after eight participants',passed=True))
     assert not set(tiny)&set(b)
     directory=OUT/'QA'
     directory.mkdir(parents=True,exist_ok=True)

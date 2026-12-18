@@ -1,0 +1,14 @@
+model,check,passed,updates,initial_bce,best_bce
+B2-D5-T2,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+B0-Duration-T0,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+B1-Stroke-T2,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+B1-Stroke-T0,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+E1-D5-Matched,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+E3-Ordered,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+E3-Ordered,"token count, order, duration, computational chunk parity",True,,,
+E4-Multiscale,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+E4-Multiscale,"token count, order, duration, computational chunk parity",True,,,
+E5-Duration-CrossTask,"full coverage, masking, isolation, gradients, numerical stability",True,,,
+E5-Duration-CrossTask,"token count, order, duration, computational chunk parity",True,,,
+E5-Duration-CrossTask,tiny participant overfit,True,7.0,0.7211918830871582,0.03544778749346733
+B2-D5-T2,exact interrupted/resumed output,True,,,

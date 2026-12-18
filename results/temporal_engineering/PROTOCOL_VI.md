@@ -15,6 +15,8 @@ Giữ cùng 258 người, sáu outer folds và ba inner folds stratified trong m
 
 Cấu hình lịch sử T0/T2 đã dùng toàn recording, giữ nguyên để đối chiếu. Cấu hình gọn lấy cửa sổ theo task trên T2 cache. Cửa sổ 128 mẫu tương ứng khoảng 640 ms của T2 khi đủ mẫu. T2 giữ endpoint từng segment, nên các khoảng cuối có thể khác đúng 5 ms. Báo coverage và không gộp qua biên segment. Benchmark CPU nội suy trực tiếp timestamp gốc lên lưới 5 ms, giữ độ dài vật lý cho từng cửa sổ. Cửa sổ không ghép giữa các task.
 
+D5 đọc cache T2 half-storage, dùng moment trước khi pack của người Train và clip z-score trong [-10, 10] như pipeline lịch sử. Tất cả cửa sổ ở cấu hình full được đưa qua CNN theo chunk. Chunking giới hạn bộ nhớ cho activation. So sánh coverage kiểm đếm số điểm và cửa sổ sau mỗi epoch. Probe vật lý chuyển signed-log cache về đơn vị nguồn và dùng phần thời gian, số mẫu đã quan sát trong từng cửa sổ. So sánh 4 và 8 epoch dùng hai snapshot từ cùng fit.
+
 OOF chi tiết theo người, checkpoint, logs và cache lưu tại `data/derived/temporal_engineering/`. GitHub chứa dự đoán tổng hợp, CI bootstrap, bảng Excel, figures và giao thức. Việc fit lại với cohort khác hoặc tuyển mẫu khác nằm ngoài CI hiện tại.
 
 ## Tái lập

@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETED",
+  "n": 258,
+  "outer": 6,
+  "inner": 3,
+  "phases": {
+    "Grid_Clock": "COMPLETED",
+    "Grid_Clock_Refit": "COMPLETED",
+    "D1": "COMPLETED",
+    "D2": "COMPLETED",
+    "D3_Representation": "COMPLETED",
+    "D3_Convolution": "COMPLETED",
+    "D4": "COMPLETED",
+    "D5": "COMPLETED"
+  }
+}

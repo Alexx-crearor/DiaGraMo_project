@@ -31,8 +31,9 @@ while ($true) {
         $currentEta=[math]::Round((8-$part.epoch)*$part.train_seconds)
     }
     $status=[ordered]@{updated=(Get-Date).ToString('o');queue=$QueuePid;last_epoch=$part;completed_outer_folds=$done;
-        last_checkpoint=$checkpoint;recent_pauses=@($tail | Where-Object { $_ -match '^(PAUSED|RESOURCE HOLD|WARNING: Worker)' } | Select-Object -Last 5);
-        gpu_mib_total_util_temperature=$gpu;estimated_training_seconds_to_epoch8=$currentEta}
+        last_checkpoint=$checkpoint;recent_pauses=@($tail | Where-Object { $_ -match '^(PAUSED|RESOURCE HOLD|WARNING: Worker)' } |
+            Select-Object -Last 5 | ForEach-Object { $_.ToString() });
+        gpu_mib_total_util_temperature=[string]$gpu;estimated_training_seconds_to_epoch8=$currentEta}
     [IO.File]::WriteAllText((Join-Path (Get-Location) "$latest.tmp"),($status | ConvertTo-Json -Depth 5))
     Move-Item -LiteralPath "$latest.tmp" -Destination $latest -Force
     Start-Sleep -Seconds 30

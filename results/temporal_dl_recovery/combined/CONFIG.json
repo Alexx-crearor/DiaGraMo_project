@@ -1,0 +1,162 @@
+{
+  "coverage": 1.0,
+  "cohort": 258,
+  "tasks": 14,
+  "outer": 6,
+  "inner": 3,
+  "backbone": "E5-Duration-CrossTask",
+  "designs": {
+    "V3-Small": {
+      "window": 256,
+      "width": 64,
+      "cnn_blocks": 3,
+      "stride": 2,
+      "tokens": 4,
+      "layers": 2,
+      "heads": 4,
+      "ffn": 256,
+      "context": 32,
+      "epochs": 150
+    },
+    "V3-Base": {
+      "window": 512,
+      "width": 128,
+      "cnn_blocks": 6,
+      "stride": 2,
+      "tokens": 8,
+      "layers": 4,
+      "heads": 4,
+      "ffn": 512,
+      "context": 64,
+      "epochs": 200
+    },
+    "V3-Large": {
+      "window": 1024,
+      "width": 256,
+      "cnn_blocks": 6,
+      "stride": 2,
+      "tokens": 16,
+      "layers": 6,
+      "heads": 8,
+      "ffn": 1024,
+      "context": 128,
+      "epochs": 200
+    }
+  },
+  "minimum_epochs": 50,
+  "patience": 25,
+  "screen_epochs": 8,
+  "rates": {
+    "V3-Small": [
+      0.0003,
+      0.001
+    ],
+    "V3-Base": [
+      0.0002,
+      0.0006
+    ],
+    "V3-Large": [
+      0.0001,
+      0.0003
+    ]
+  },
+  "profiling": [
+    {
+      "model": "V3-Small",
+      "policy": {
+        "amp": true,
+        "checkpoint": true,
+        "micro": 1,
+        "chunk": 64
+      },
+      "attempts": [
+        {
+          "amp": true,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "load_and_pad_s": 0.029209100059233606,
+          "transfer_and_pin_s": 0.012397799990139902,
+          "normalize_s": 0.11483089998364449,
+          "allocated_mib": 315.25341796875,
+          "reserved_mib": 506.0,
+          "gpu_used_mib": 633,
+          "gpu_total_mib": 4096,
+          "gpu_utilization_pct": 74,
+          "points": 446861,
+          "windows": 2695,
+          "seconds": 1.012710600043647,
+          "parameters": 431071,
+          "safe": true
+        }
+      ]
+    },
+    {
+      "model": "V3-Base",
+      "policy": {
+        "amp": true,
+        "checkpoint": true,
+        "micro": 1,
+        "chunk": 64
+      },
+      "attempts": [
+        {
+          "amp": true,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "load_and_pad_s": 0.03298760007601231,
+          "transfer_and_pin_s": 0.012026900076307356,
+          "normalize_s": 0.008493099943734705,
+          "allocated_mib": 341.11767578125,
+          "reserved_mib": 648.0,
+          "gpu_used_mib": 777,
+          "gpu_total_mib": 4096,
+          "gpu_utilization_pct": 99,
+          "points": 446861,
+          "windows": 1936,
+          "seconds": 3.3261279999278486,
+          "parameters": 2112445,
+          "safe": true
+        }
+      ]
+    },
+    {
+      "model": "V3-Large",
+      "policy": {
+        "amp": false,
+        "checkpoint": true,
+        "micro": 1,
+        "chunk": 64
+      },
+      "attempts": [
+        {
+          "amp": true,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "failed": "AMP parity on full participant failed"
+        },
+        {
+          "amp": false,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "load_and_pad_s": 0.030330799985677004,
+          "transfer_and_pin_s": 0.020117899985052645,
+          "normalize_s": 0.014063499984331429,
+          "allocated_mib": 1027.7607421875,
+          "reserved_mib": 1498.0,
+          "gpu_used_mib": 1627,
+          "gpu_total_mib": 4096,
+          "gpu_utilization_pct": 90,
+          "points": 446861,
+          "windows": 1624,
+          "seconds": 4.688069500029087,
+          "parameters": 9901735,
+          "safe": true
+        }
+      ]
+    }
+  ]
+}

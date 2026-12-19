@@ -1,0 +1,104 @@
+{
+  "device": "Quadro T1000",
+  "reserved_os_mib": 512,
+  "measurements": [
+    {
+      "model": "V3-Small",
+      "policy": {
+        "amp": true,
+        "checkpoint": true,
+        "micro": 1,
+        "chunk": 64
+      },
+      "attempts": [
+        {
+          "amp": true,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "load_and_pad_s": 0.029209100059233606,
+          "transfer_and_pin_s": 0.012397799990139902,
+          "normalize_s": 0.11483089998364449,
+          "allocated_mib": 315.25341796875,
+          "reserved_mib": 506.0,
+          "gpu_used_mib": 633,
+          "gpu_total_mib": 4096,
+          "gpu_utilization_pct": 74,
+          "points": 446861,
+          "windows": 2695,
+          "seconds": 1.012710600043647,
+          "parameters": 431071,
+          "safe": true
+        }
+      ]
+    },
+    {
+      "model": "V3-Base",
+      "policy": {
+        "amp": true,
+        "checkpoint": true,
+        "micro": 1,
+        "chunk": 64
+      },
+      "attempts": [
+        {
+          "amp": true,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "load_and_pad_s": 0.03298760007601231,
+          "transfer_and_pin_s": 0.012026900076307356,
+          "normalize_s": 0.008493099943734705,
+          "allocated_mib": 341.11767578125,
+          "reserved_mib": 648.0,
+          "gpu_used_mib": 777,
+          "gpu_total_mib": 4096,
+          "gpu_utilization_pct": 99,
+          "points": 446861,
+          "windows": 1936,
+          "seconds": 3.3261279999278486,
+          "parameters": 2112445,
+          "safe": true
+        }
+      ]
+    },
+    {
+      "model": "V3-Large",
+      "policy": {
+        "amp": false,
+        "checkpoint": true,
+        "micro": 1,
+        "chunk": 64
+      },
+      "attempts": [
+        {
+          "amp": true,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "failed": "AMP parity on full participant failed"
+        },
+        {
+          "amp": false,
+          "checkpoint": true,
+          "micro": 1,
+          "chunk": 64,
+          "load_and_pad_s": 0.030330799985677004,
+          "transfer_and_pin_s": 0.020117899985052645,
+          "normalize_s": 0.014063499984331429,
+          "allocated_mib": 1027.7607421875,
+          "reserved_mib": 1498.0,
+          "gpu_used_mib": 1627,
+          "gpu_total_mib": 4096,
+          "gpu_utilization_pct": 90,
+          "points": 446861,
+          "windows": 1624,
+          "seconds": 4.688069500029087,
+          "parameters": 9901735,
+          "safe": true
+        }
+      ]
+    }
+  ],
+  "decision": "measured full participant FP32 inference + AMP update"
+}
